@@ -3,3 +3,4 @@
 data/openfema/*.jsonl
 data/ejscreen/*.csv
 data/cejst/*.csv
+data/nri/*.csv

@@ -131,3 +131,23 @@ cejst_state <- cejst %>%
 
 write_csv(cejst_state, "aggregated/cejst_by_state.csv")
 cat("CEJST aggregated:", nrow(cejst_state), "states/territories\n")
+
+## ---- National Risk Index (NRI) ----
+## Already one row per state; just select/rename the columns used downstream.
+
+nri_raw <- read_csv("data/nri/NRI_Table_States.csv",
+                     col_select = c(STATE, POPULATION, EAL_SCORE, EAL_VALT),
+                     col_types = cols(.default = col_guess()))
+
+nri_state <- nri_raw %>%
+  filter(!is.na(STATE), STATE != "") %>%
+  transmute(
+    state = STATE,
+    population = POPULATION,
+    eal_score = EAL_SCORE,
+    eal_valt = EAL_VALT
+  ) %>%
+  arrange(desc(eal_score))
+
+write_csv(nri_state, "aggregated/nri_by_state.csv")
+cat("NRI aggregated:", nrow(nri_state), "states/territories\n")

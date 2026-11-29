@@ -14,10 +14,12 @@ six_states <- c("Louisiana", "Kentucky", "Mississippi", "Oklahoma", "West Virgin
 
 fund <- read_csv("aggregated/openfema_funding_by_state_2017_2026.csv", show_col_types = FALSE)
 cejst <- read_csv("aggregated/cejst_by_state.csv", show_col_types = FALSE)
+nri <- read_csv("aggregated/nri_by_state.csv", show_col_types = FALSE) %>% select(state, eal_score)
 
 territories <- c("Puerto Rico", "Guam", "Virgin Islands", "American Samoa", "Northern Mariana Islands")
 
 combined_all <- inner_join(fund, cejst, by = "state") %>%
+  inner_join(nri, by = "state") %>%
   filter(population > 0, total_federal_funding >= 0) %>%
   mutate(
     funding_per_capita = total_federal_funding / population,
@@ -50,6 +52,13 @@ cor_log_with_territories <- cor(combined_all$pct_population_disadvantaged, combi
 
 model_uncontrolled <- lm(log_funding_per_capita ~ pct_population_disadvantaged, data = combined)
 model_controlled <- lm(log_funding_per_capita ~ pct_population_disadvantaged + pa_disasters, data = combined)
+# Severity-weighted alternative: FEMA's National Risk Index Expected Annual
+# Loss score (EAL_SCORE) in place of a raw disaster count -- see
+# data/nri/README.md for why this is a cleaner control (it's a pre-existing,
+# FEMA-modeled hazard-exposure measure, not something mechanically close to
+# the funding outcome itself the way a declared-disaster count is).
+model_severity <- lm(log_funding_per_capita ~ pct_population_disadvantaged + eal_score, data = combined)
+model_both <- lm(log_funding_per_capita ~ pct_population_disadvantaged + pa_disasters + eal_score, data = combined)
 
 territory_table <- combined_all %>%
   filter(is_territory) %>%
@@ -78,11 +87,21 @@ results_txt <- c(
   "=== Model 2: log(funding per capita) ~ vulnerability % + disaster count (controlled), 50 states + DC ===",
   capture.output(summary(model_controlled)),
   "",
-  "=== Does controlling for disaster frequency change the vulnerability coefficient? ===",
-  paste("Uncontrolled coefficient on vulnerability %:", round(coef(model_uncontrolled)["pct_population_disadvantaged"], 4)),
-  paste("Controlled coefficient on vulnerability %:  ", round(coef(model_controlled)["pct_population_disadvantaged"], 4)),
-  paste("R-squared, uncontrolled:", round(summary(model_uncontrolled)$r.squared, 3)),
-  paste("R-squared, controlled:  ", round(summary(model_controlled)$r.squared, 3)),
+  "=== Model 3: log(funding per capita) ~ vulnerability % + NRI Expected Annual Loss score (severity-weighted control), 50 states + DC ===",
+  capture.output(summary(model_severity)),
+  "",
+  "=== Model 4: log(funding per capita) ~ vulnerability % + disaster count + NRI EAL score (both controls), 50 states + DC ===",
+  capture.output(summary(model_both)),
+  "",
+  "=== Does controlling for disaster frequency/severity change the vulnerability coefficient? ===",
+  paste("Uncontrolled coefficient on vulnerability %:                 ", round(coef(model_uncontrolled)["pct_population_disadvantaged"], 4)),
+  paste("Controlled (disaster count) coefficient on vulnerability %:  ", round(coef(model_controlled)["pct_population_disadvantaged"], 4)),
+  paste("Controlled (NRI severity) coefficient on vulnerability %:    ", round(coef(model_severity)["pct_population_disadvantaged"], 4)),
+  paste("Controlled (both) coefficient on vulnerability %:            ", round(coef(model_both)["pct_population_disadvantaged"], 4)),
+  paste("R-squared, uncontrolled:          ", round(summary(model_uncontrolled)$r.squared, 3)),
+  paste("R-squared, disaster-count control:", round(summary(model_controlled)$r.squared, 3)),
+  paste("R-squared, NRI-severity control:  ", round(summary(model_severity)$r.squared, 3)),
+  paste("R-squared, both controls:         ", round(summary(model_both)$r.squared, 3)),
   "",
   "=== Territories, reported separately (not in the regression above) ===",
   capture.output(print(territory_table, n = Inf))

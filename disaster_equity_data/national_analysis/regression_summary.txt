@@ -57,11 +57,62 @@ Multiple R-squared:  0.208,	Adjusted R-squared:  0.175
 F-statistic: 6.303 on 2 and 48 DF,  p-value: 0.003711
 
 
-=== Does controlling for disaster frequency change the vulnerability coefficient? ===
-Uncontrolled coefficient on vulnerability %: -0.003
-Controlled coefficient on vulnerability %:   -0.0132
-R-squared, uncontrolled: 0.003
-R-squared, controlled:   0.208
+=== Model 3: log(funding per capita) ~ vulnerability % + NRI Expected Annual Loss score (severity-weighted control), 50 states + DC ===
+
+Call:
+lm(formula = log_funding_per_capita ~ pct_population_disadvantaged + 
+    eal_score, data = combined)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.76487 -0.40074  0.01628  0.46576  1.88831 
+
+Coefficients:
+                              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                   6.118139   0.282669  21.644   <2e-16 ***
+pct_population_disadvantaged -0.005424   0.007789  -0.696    0.490    
+eal_score                     0.003516   0.004122   0.853    0.398    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.731 on 48 degrees of freedom
+Multiple R-squared:  0.01835,	Adjusted R-squared:  -0.02255 
+F-statistic: 0.4487 on 2 and 48 DF,  p-value: 0.6411
+
+
+=== Model 4: log(funding per capita) ~ vulnerability % + disaster count + NRI EAL score (both controls), 50 states + DC ===
+
+Call:
+lm(formula = log_funding_per_capita ~ pct_population_disadvantaged + 
+    pa_disasters + eal_score, data = combined)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-1.4198 -0.4625 -0.0736  0.4757  1.6803 
+
+Coefficients:
+                               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                   5.9226893  0.2631070  22.511  < 2e-16 ***
+pct_population_disadvantaged -0.0133207  0.0074517  -1.788  0.08029 .  
+pa_disasters                  0.0503187  0.0149965   3.355  0.00158 ** 
+eal_score                     0.0002368  0.0038668   0.061  0.95143    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.6636 on 47 degrees of freedom
+Multiple R-squared:  0.2081,	Adjusted R-squared:  0.1575 
+F-statistic: 4.116 on 3 and 47 DF,  p-value: 0.01132
+
+
+=== Does controlling for disaster frequency/severity change the vulnerability coefficient? ===
+Uncontrolled coefficient on vulnerability %:                  -0.003
+Controlled (disaster count) coefficient on vulnerability %:   -0.0132
+Controlled (NRI severity) coefficient on vulnerability %:     -0.0054
+Controlled (both) coefficient on vulnerability %:             -0.0133
+R-squared, uncontrolled:           0.003
+R-squared, disaster-count control: 0.208
+R-squared, NRI-severity control:   0.018
+R-squared, both controls:          0.208
 
 === Territories, reported separately (not in the regression above) ===
 # A tibble: 5 x 4
