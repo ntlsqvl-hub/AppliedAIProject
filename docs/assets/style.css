@@ -295,6 +295,55 @@ figcaption {
   border-radius: 4px;
 }
 
+.criteria-list {
+  list-style: none;
+  counter-reset: criteria;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.criteria-list li {
+  counter-increment: criteria;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px 14px 52px;
+  position: relative;
+}
+
+.criteria-list li::before {
+  content: counter(criteria);
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--nav-bg);
+  color: var(--nav-text);
+  font-weight: 650;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.criteria-name {
+  font-weight: 650;
+  font-size: 14.5px;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.criteria-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
 footer {
   max-width: 1040px;
   margin: 0 auto;

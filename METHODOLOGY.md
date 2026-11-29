@@ -126,7 +126,7 @@ the documented URLs; everything under 40MB is committed.
 
 ## Sources informing each policy alternative
 
-The six alternatives below come from the project's policy-analysis write-up (not
+The five alternatives below come from the project's policy-analysis write-up (not
 yet committed as a standalone memo). Each entry links the specific documents
 from `state_case_study_sources.md` that provide evidence for or against that
 alternative, with a one-line note on what the source actually shows.
@@ -147,24 +147,14 @@ alternative, with a one-line note on what the source actually shows.
 - [Headwaters Economics, "FEMA's BRIC Program Continues to Fund Innovative Risk Reduction but Community Capacity Limits Access"](https://headwaterseconomics.org/natural-hazards/flooding/femas-bric-program-continues-to-fund-innovative-risk-reduction-but-community-capacity-limits-access/) — quantifies the mechanism directly: 3% of national-competition BRIC funding went to low-capacity counties vs. 83% to high-capacity counties.
 - [Headwaters Economics, "Capacity-limited states still struggle to access FEMA BRIC grants"](https://headwaterseconomics.org/equity/capacity-limited-fema-bric-grants/) — 94% of FY2020 BRIC funding went to coastal/wealthier states; only 19 states received any award in the FY2021 national competition.
 
-### D. NFIP means-tested subsidy reform
-No document in this project's 62-source corpus directly addresses NFIP reform —
-research for Mississippi and Arkansas specifically looked for NFIP-related
-congressional action and found none that could be verified (see those states'
-"not verified / excluded" notes in `state_case_study_sources.md`). This option
-is informed by general, external knowledge of NFIP's documented affordability
-gap and its multi-decade history of stalled reform in Congress, not by a
-source in this project's own corpus. Flagging this gap explicitly rather than
-citing something that isn't there.
-
-### E. Hybrid (equity-weighted aid + mandated pre-disaster investment)
+### D. Hybrid (equity-weighted aid + mandated pre-disaster investment)
 This option is a synthesis, not drawn from a single source, but draws
 structurally on:
 - [Oklahoma HB 2912 & HB 2913](https://www.kosu.org/local-news/2024-05-14/oklahoma-lawmakers-approve-disaster-relief-package-to-rebuild-rural-towns-hit-by-tornadoes) (2024) — a real example of mandated state investment (a dedicated revolving fund) paired with disaster relief, the model for the "mandated pre-disaster investment" half of this option.
 - [KY Legislative Research Commission, Disaster Prevention and Resiliency Task Force Recommendations Memo](https://apps.legislature.ky.gov/CommitteeDocuments/392/37929/Disaster%20Prevention%20and%20Resiliency%20Task%20Force_Recommendations%20Memo.pdf) (Nov. 2025) — recommends a state revolving fund and Catastrophe Savings Accounts, i.e., an independently-arrived-at version of the same "mandate investment alongside relief" logic.
 - [GAO-22-104039](https://www.gao.gov/products/gao-22-104039) — its recommendation for an interagency equity-data plan is the closest existing federal proposal to this option's "equity-weighted aid" half, though GAO's recommendation stops short of an actual weighting formula.
 
-### F. State-level match-relief funds
+### E. State-level match-relief funds
 - [Oklahoma HB 2912 & HB 2913](https://www.kosu.org/local-news/2024-05-14/oklahoma-lawmakers-approve-disaster-relief-package-to-rebuild-rural-towns-hit-by-tornadoes) (signed May 2024) — the clearest direct template: a dedicated state fund created specifically to cover the FEMA Public Assistance cost-share match for rural tornado-damaged towns.
 - [KY General Assembly EKSAFE fund](https://apps.legislature.ky.gov/record/interim_records/Interim_Sep22.pdf) (HB1/SB1, 2022 Third Extraordinary Session) — a ~$213M state fund created in special session to bridge federal recovery gaps after the 2022 Eastern Kentucky flood.
 - [KY HB 544 / "SAFE 4860"](https://www.wvxu.org/politics/2025-03-11/last-minute-legislation-creates-disaster-relief-fund-for-kentucky-2025-flooding) (2025) — raised Kentucky's annual governor-declared-emergency flood-spending cap from $50M to $100M, with Gov. Beshear on record saying it "isn't enough" — evidence this approach is real but insufficient on its own.
