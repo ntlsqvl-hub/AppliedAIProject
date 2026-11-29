@@ -1,5 +1,9 @@
 # Topic model of the state case-study documents
 
+## Setup
+
+`fetch_documents.py` needs three Python packages not in the standard library: `pip install -r requirements.txt` (run from this folder). `parse_manifest.py`, `categorize_sources.py`, and `topic_model.R` need nothing beyond the R packages listed below.
+
 ## Method
 
 - **Corpus**: full text of 73 of the 77 documents in `../state_case_study_sources.md`, fetched directly from their source URLs (not the short summaries in that file). Four documents could not be fetched — see "Fetch notes" below.

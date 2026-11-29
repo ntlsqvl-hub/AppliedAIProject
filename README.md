@@ -1,6 +1,31 @@
 # AppliedAIProject
+
 ### Policy question: How can federal disaster-recovery and restoration mechanisms address the disproportionate harm that extreme weather events impose on marginalized communities in the United States?
-Audience: State/local emergency management officials and legislators deciding how to allocate climate-resilience and disaster-recovery funding.
-Proposed data source: OpenFEMA on where federal disaster funding goes, mirrors of EJScreen and CEJST data.
-Intended product: decision memo with technical appendix.
-Project website: https://ntlsqvl-hub.github.io/AppliedAIProject/
+
+**Audience**: State/local emergency management officials and legislators deciding how to allocate climate-resilience and disaster-recovery funding.
+
+**Data sources**: OpenFEMA (Public Assistance and Hazard Mitigation funding), mirrors of EJSCREEN and CEJST (vulnerability indicators), FEMA's National Risk Index, and the Federal Register.
+
+**Intended product**: decision memo with technical appendix.
+
+**Project website**: https://ntlsqvl-hub.github.io/AppliedAIProject/
+
+**To reproduce any result in this repo, start with [METHODOLOGY.md](METHODOLOGY.md)** — it's the single entry point tying every pipeline stage to the exact script/command that produces it, in order.
+
+## Repository structure
+
+```
+AppliedAIProject/
+├── METHODOLOGY.md            # Start here to reproduce anything
+├── LICENSE
+├── disaster_equity_data/     # Core pipeline: OpenFEMA + CEJST + EJSCREEN + NRI
+│   ├── data/                 # Raw pulls (gitignored; see each source's own README to re-fetch)
+│   ├── aggregated/           # State-level outputs tracked in git
+│   ├── figures/              # The flagship funding-vs-vulnerability figure + script
+│   ├── national_analysis/    # 50-state regression testing the equity-impact claim
+│   ├── topic_model/          # LDA topic model + source-type/evidence-quality check
+│   └── state_case_study_sources.md   # The 77-document qualitative corpus
+├── federal_register_extreme_weather/ # EPA rules mentioning extreme weather/community
+├── docs/                     # The GitHub Pages site (Home / Analysis / Sources)
+└── In Class Exercises/       # Unrelated coursework, not part of this project
+```
