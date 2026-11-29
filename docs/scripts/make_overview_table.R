@@ -52,8 +52,8 @@ overview <- tibble::tribble(
 
   "State case-study documents", "GAO, legislative & agency records",
   "2017-2026",
-  62L,
-  "Document (6 states)"
+  sum(grepl("^[0-9]+\\. \\*\\*", readLines(file.path(repo_root, "disaster_equity_data/state_case_study_sources.md")))),
+  "Document (8 states)"
 ) %>%
   mutate(Records = format(Records, big.mark = ",", trim = TRUE))
 

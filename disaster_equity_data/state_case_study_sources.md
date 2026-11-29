@@ -3,7 +3,7 @@
 Textual sources (GAO reports, legislative history, program documentation,
 delegation/governor/legislature action) supporting the memo's qualitative
 case studies, gathered to pair with the quantitative state-level data in
-`aggregated/`. Six states were researched in parallel by separate
+`aggregated/`. Eight states were researched in parallel by separate
 subagents, each instructed to only cite sources it could verify were real —
 sources it couldn't confirm are noted as gaps, not guessed at.
 
@@ -11,13 +11,17 @@ sources it couldn't confirm are noted as gaps, not guessed at.
 file included older sources (back to 1988); those were dropped in this
 revision to keep the case studies focused on the current policy landscape.
 First pull: 2026-10-15. Delegation/governor/legislature documents added:
-2026-10-22.
+2026-10-22. Alabama and New Mexico added: 2026-11-29, based on their
+national ranking (see `national_analysis/`) as the 7th- and 5th-most
+CEJST-vulnerable states, respectively, among the 50 states + DC.
 
 Two groups, based on the funding-vs-vulnerability pattern in
 `aggregated/openfema_funding_by_state_2017_2026.csv` joined against
-`aggregated/cejst_by_state.csv` / `aggregated/ejscreen_by_state.csv`:
-- **High-vulnerability, high-funding**: Louisiana, Kentucky, Mississippi
-- **High-vulnerability, low-funding**: Oklahoma, West Virginia, Arkansas
+`aggregated/cejst_by_state.csv` / `aggregated/ejscreen_by_state.csv`, now
+extended with each state's national funding percentile (see
+`national_analysis/national_funding_vulnerability_table.csv`):
+- **High-vulnerability, high-funding**: Louisiana, Kentucky, Mississippi, New Mexico (92nd percentile vulnerability, 78th percentile funding — high vulnerability paired with solid funding, a useful contrast to the low-funding group below)
+- **High-vulnerability, low-funding**: Oklahoma, West Virginia, Arkansas, Alabama (88th percentile vulnerability, 8th percentile funding — the single starkest mismatch in the set, worse than Oklahoma's)
 
 ---
 
@@ -67,6 +71,18 @@ Two groups, based on the funding-vs-vulnerability pattern in
 
 *Not verified / excluded:* a widely-reported ~$132M HUD civil-rights settlement (Mississippi Center for Justice v. HUD) over disparate treatment of Black wind-damaged homeowners is reported by NPR/wire services but the primary settlement document/docket could not be located — **still the single most promising unverified lead for the equity argument.** A Mississippi Legislature FY2023/2024 line-item appropriation for Rolling Fork/Sharkey County tornado relief was discussed in floor coverage but no final enacted bill could be confirmed (two 2024 House bills, HB1964/HB1970, died in committee).
 
+## New Mexico (7)
+
+1. **Hermit's Peak/Calf Canyon Fire Assistance Act, Public Law 117-180, §136** (signed Sept. 30, 2022). https://www.govinfo.gov/content/pkg/PLAW-117publ180/html/PLAW-117publ180.htm — *Cost/fiscal feasibility, administrative complexity.* Creates a dedicated FEMA compensation account, appropriates $2.5 billion (available until expended) for victims of a wildfire caused by a U.S. Forest Service prescribed burn that escaped control — an unusual case where the federal government directly compensates for a disaster it caused, rather than funding recovery from a natural hazard.
+2. **DHS OIG-25-18, "FEMA Established a Process to Review Hermit's Peak Assistance Claims but Did Not Meet Required Processing and Reporting Timeframes"** (Feb. 2025). https://oig.dhs.gov/sites/default/files/assets/2025-02/OIG-25-18-Feb25.pdf — *Administrative complexity.* Found FEMA missed its own statutory claims-processing and reporting deadlines; as of the audit, only ~31% of appropriated funds ($1.23B of ~$2.5B) had been paid out across ~9,942 claims.
+3. **GAO-25-106862, "Wildfires: Additional Actions Needed to Address FEMA Assistance Challenges"** (Dec. 18, 2024). https://www.gao.gov/products/GAO-25-106862 — *Administrative complexity.* National review of FEMA wildfire assistance FY2019-2023; found mitigation assistance too slow to prevent post-fire flooding/erosion and recommended tribes be allowed to request Fire Management Assistance Grant declarations directly from FEMA (DHS non-concurred). Does not name New Mexico specifically.
+4. **New Mexico Senate Bill 6 (2023)** — Gov. Michelle Lujan Grisham press release, "Governor Hails Bipartisan Passage of Hermits Peak-Calf Canyon Fire Recovery Funds Legislation" (Feb. 14, 2023). https://www.governor.state.nm.us/2023/02/14/governor-hails-bipartisan-passage-of-hermits-peak-calf-canyon-fire-recovery-funds-legislation/ — *Cost/fiscal feasibility.* Created a $100M state loan fund letting local governments borrow against FEMA Public Assistance-approved infrastructure projects, reimbursed to the state upon federal payout — a state-level cost-share bridge mechanism similar in spirit to Oklahoma's and Kentucky's funds.
+5. **Heinrich/Lujan/Leger Fernández press release, "Heinrich, Leger Fernández, Luján Demand FEMA Fix Hermit's Peak Claims Failures, Pay Survivors Now"** (Nov. 7, 2025). https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-leger-fernandez-lujan-demand-fema-fix-hermits-peak-claims-failures-pay-survivors-now — *Political feasibility, administrative complexity.* NM's full delegation demanded FEMA pay total-loss claims after missing its own March 2025 deadline and disclose backlog/appeals data — a documented case of delegation pressure over administrative failure, not just funding levels.
+6. **FEMA, Hermit's Peak/Calf Canyon Fire Assistance Interim Final Rule** (published Aug. 29, 2023). https://www.fema.gov/sites/default/files/documents/fema_hermits-peak-calf-canyon-fire-assistance-interim-final-rule.pdf — *Administrative complexity.* The regulatory text implementing the Act's claims procedures and documentation requirements.
+7. **New Mexico Legislative Finance Committee handout, "LFC Fire Recovery Funding"** (Jul. 1, 2025). https://www.nmlegis.gov/handouts/WNR%20070125%20Item%204%20LFC%20Fire%20Recovery%20Funding.pdf — *Administrative complexity, cost/fiscal feasibility.* Reportedly flags that one county held $41.1M in zero-interest state recovery loans but had spent none, and raises state-audit concerns over $2.7M unaccounted for. **Caveat: found via search-result summary; direct fetch failed in this session (DNS error) — re-verify the full PDF before citing specifics.**
+
+*Not verified / excluded:* no GAO report names New Mexico or the Hermit's Peak/Calf Canyon fire specifically (GAO-25-106862 is the closest, but is a national study); no primary NM Dept. of Homeland Security and Emergency Management documentation on tribal (Navajo Nation, the 19 Pueblos) BRIC/HMGP grant-writing capacity could be confirmed; the original 2022 gubernatorial state-of-emergency executive orders were reported only via secondary news sources, not located as primary text; an oversight.gov audit titled "FEMA Properly Processed Hermit's Peak/Calf Canyon Claims but Overcompensated Some Claimants" could not be fetched (HTTP 406) and its report number is unconfirmed; H.R. 5888 (would extend the Act to the Cerro Pelado Fire) — enactment status unconfirmed.
+
 ## Oklahoma (9)
 
 1. **Gov. Mary Fallin and Cherokee Nation, joint SBA disaster declaration request**, Dec. 17, 2018. https://newson6.com/story/5e35d1ac2f69d76f62017362/fallin-asks-for-cherokee-county-disaster-declaration — *Cost/fiscal feasibility, administrative complexity.* After FEMA denied the area (citing a high share of secondary/vacation homes), Fallin and the Cherokee Nation jointly petitioned the SBA instead — illustrates how FEMA eligibility rules can push lower-resourced/rural claimants to a weaker loan remedy.
@@ -113,12 +129,26 @@ Two groups, based on the funding-vs-vulnerability pattern in
 
 *Not verified / excluded:* no GAO report names Arkansas specifically; no Arkansas-specific BRIC/HMGP application-vs-award counts found (would need a direct OpenFEMA query or FOIA); no NFIP-reform hearing testimony or new legislative appropriations act (beyond the Governor's existing discretionary disaster fund) could be confirmed.
 
+## Alabama (8)
+
+1. **FEMA, "Alabama Severe Storms, Straight-line Winds, and Tornadoes" (DR-4419-AL)**. https://www.fema.gov/disaster/4419 — *Political feasibility.* Documents the March 2019 Beauregard/Lee County EF4 tornado declaration: Gov. Kay Ivey's expedited request and Trump's same-week approval; final obligated totals $1.30M Individual Assistance, $3.69M Public Assistance, $562,426.53 HMGP.
+2. **Rep. Terri Sewell, "Rep. Sewell Leads Alabama Delegation in Letter Urging President Biden to Increase Federal Cost Share for FEMA Public Assistance to 100%"** (Jan. 26, 2023). https://sewell.house.gov/2023/1/rep-sewell-leads-alabama-delegation-in-letter-urging-president-biden-to-increase-federal-cost-share-for-fema-public-assistance-to-100-following-january-12th-storms — *Political feasibility.* All nine Alabama delegation members (including Tuberville, Britt) asked for a 75%→100% cost-share increase after the Jan. 12, 2023 Selma-area storms (DR-4684-AL).
+3. **Sen. Katie Britt, "Senator Katie Britt, Alabama Delegation Secure 100% Federal Cost Share Increase for FEMA Assistance"** (Feb. 15, 2023). https://www.britt.senate.gov/press-releases/senator-katie-britt-alabama-delegation-secure-100-federal-cost-share-increase-for-fema-assistance — *Political feasibility, cost/fiscal feasibility.* Confirms the White House granted the 100% increase (debris removal/emergency protective measures) for a 30-day window — a direct precedent for Option B (cost-share formula reform) alongside Louisiana's and West Virginia's.
+4. **GAO-21-140** (see Oklahoma #2) — *Administrative complexity.* Same national "complex and lengthy" HMA-application finding, applied here as context for Alabama; the 12 jurisdictions interviewed are not named, so Alabama's specific inclusion is unconfirmed.
+5. **GAO-26-107774** (see Oklahoma #8) — *Administrative complexity.* Same national BRIC-backlog finding; Alabama's inclusion in the 6-state sample is unconfirmed.
+6. **State of Alabama, Single Audit of Federal Award Programs, Report 26-367** (FY Oct. 2024–Sept. 2025, filed Jun. 26, 2026). https://alison.legislature.state.al.us/files/pdf/eopa/audit_reports/26-367_26-367-Single%20Audit.pdf — *Administrative complexity, cost/fiscal feasibility.* The strongest Alabama-specific primary document found: AEMA's actual FY2025 federal pass-through spending shows Public Assistance $38.2M and HMGP $5.84M, but Pre-Disaster Mitigation/BRIC only $453,462 — a striking gap between recovery spending and competitive mitigation uptake.
+7. **Alabama Administrative Code r. 320-1-1-.03 ("Funding")**. https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-320-1-1-.03 — *Cost/fiscal feasibility.* Requires state/local governments to match Alabama EMA Program federal assistance on a one-for-one (50/50) basis.
+8. **Code of Alabama 1975 § 31-9-81, Alabama Disaster Recovery Fund**. https://law.justia.com/codes/alabama/2020/title-31/chapter-9/article-4/section-31-9-81/ — *Cost/fiscal feasibility.* Establishes a state disaster recovery fund the Legislature may capitalize from General Fund revenue or federal monies — a state-fund mechanism comparable to Oklahoma's and Kentucky's, though with no evidence found that it has actually been capitalized or used for a FEMA cost-share match specifically. **Caveat: confirmed only via a Justia mirror; the official alison.legislature.state.al.us page returned a 403 error — re-verify current statutory text before citing.**
+
+*Not verified / excluded:* no GAO report names Alabama specifically; no count of Alabama's BRIC applications submitted vs. awarded; no documentation found on the Black Belt region's (a historically under-resourced, majority-Black area) specific difficulty fronting HMGP/BRIC match; no Alabama Legislature bill comparable to Oklahoma's HB2912/2913 or Kentucky's EKSAFE creating a dedicated state fund for the FEMA cost-share match specifically; congressional/gubernatorial actions for the 2021 Easter tornado outbreak and Hurricane Sally (2020) appeared in search snippets but could not be independently verified against a primary document in this session.
+
 ---
 
 ## Cross-cutting gaps for the memo to flag
 
-- The "low-capacity states get disadvantaged by BRIC" argument rests on **national** GAO/Headwaters Economics evidence applied to Oklahoma, West Virginia, and Arkansas — no state-specific GAO audit exists for any of the three.
-- State-specific BRIC/HMGP application-vs-award counts for Oklahoma and Arkansas aren't publicly searchable as text; a direct OpenFEMA API query (same method used in `aggregate.R`) could fill this gap quantitatively.
+- The "low-capacity states get disadvantaged by BRIC" argument rests on **national** GAO/Headwaters Economics evidence applied to Oklahoma, West Virginia, Arkansas, and Alabama — no state-specific GAO audit exists for any of the four.
+- State-specific BRIC/HMGP application-vs-award counts for Oklahoma, Arkansas, and Alabama aren't publicly searchable as text; a direct OpenFEMA API query (same method used in `aggregate.R`) could fill this gap quantitatively. Alabama's own FY2025 single audit (see Alabama #6) is the closest thing found to hard numbers here — it shows PDM/BRIC spending two orders of magnitude smaller than PA spending, which is suggestive but not the same as an application-to-award ratio.
 - A Mississippi HUD civil-rights settlement over disparate treatment of Black wind-damaged homeowners is reported in secondary sources but unverified here — the single most promising unverified lead for the equity argument specifically.
+- New Mexico's Hermit's Peak/Calf Canyon claims process (DHS OIG-25-18) is the single strongest *documented* administrative-complexity finding in the whole corpus — a named federal program, a named federal audit, and a specific missed-deadline finding, rather than a general GAO pattern applied by inference. Worth leading with in the memo's administrative-complexity section.
 - Several sources are letters/press releases from the actors they describe (self-interested framing) rather than neutral accounts — treat as confirming that an action happened (e.g., "the delegation lobbied for X"), not as evidence of the outcome's merits.
 - A few dates are approximate or unconfirmed against the primary document (flagged inline above) — re-verify before direct citation in the final memo.

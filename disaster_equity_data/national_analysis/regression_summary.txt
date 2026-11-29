@@ -1,0 +1,75 @@
+NATIONAL FUNDING-VS-VULNERABILITY ANALYSIS
+Primary sample: 50 states + DC (n = 51 )
+Territories (Puerto Rico, Guam, Virgin Islands, American Samoa, N. Mariana
+Islands) are excluded from the primary analysis and reported separately
+below, because their small populations turn modest dollar amounts into
+extreme per-capita values that swamp a pooled regression.
+
+=== Correlations, 50 states + DC (vulnerability % vs. funding per capita) ===
+Pearson, raw dollars:         r = -0.007
+Pearson, log dollars:         r = -0.059
+Spearman (rank), raw dollars: r = -0.081
+
+For comparison, pooling territories back in inflates this to r = 0.58 -- driven almost entirely by 4-5 small territories, not a real relationship. See below.
+
+=== Model 1: log(funding per capita) ~ vulnerability % (uncontrolled), 50 states + DC ===
+
+Call:
+lm(formula = log_funding_per_capita ~ pct_population_disadvantaged, 
+    data = combined)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.77350 -0.41584 -0.02986  0.43789  1.98040 
+
+Coefficients:
+                              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                   6.229279   0.250155  24.902   <2e-16 ***
+pct_population_disadvantaged -0.002985   0.007225  -0.413    0.681    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.729 on 49 degrees of freedom
+Multiple R-squared:  0.003472,	Adjusted R-squared:  -0.01687 
+F-statistic: 0.1707 on 1 and 49 DF,  p-value: 0.6813
+
+
+=== Model 2: log(funding per capita) ~ vulnerability % + disaster count (controlled), 50 states + DC ===
+
+Call:
+lm(formula = log_funding_per_capita ~ pct_population_disadvantaged + 
+    pa_disasters, data = combined)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.41874 -0.46222 -0.07035  0.47992  1.68513 
+
+Coefficients:
+                              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                   5.928794   0.240946  24.606  < 2e-16 ***
+pct_population_disadvantaged -0.013203   0.007126  -1.853 0.070055 .  
+pa_disasters                  0.050551   0.014358   3.521 0.000954 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.6566 on 48 degrees of freedom
+Multiple R-squared:  0.208,	Adjusted R-squared:  0.175 
+F-statistic: 6.303 on 2 and 48 DF,  p-value: 0.003711
+
+
+=== Does controlling for disaster frequency change the vulnerability coefficient? ===
+Uncontrolled coefficient on vulnerability %: -0.003
+Controlled coefficient on vulnerability %:   -0.0132
+R-squared, uncontrolled: 0.003
+R-squared, controlled:   0.208
+
+=== Territories, reported separately (not in the regression above) ===
+# A tibble: 5 x 4
+  state                    pct_population_disadv~1 funding_per_capita population
+  <chr>                                      <dbl>              <dbl>      <dbl>
+1 Virgin Islands                              80.8            262607.      87146
+2 American Samoa                             100               20712.      49710
+3 Puerto Rico                                 94.6             13307.    3318447
+4 Northern Mariana Islands                   100               10646.      47329
+5 Guam                                        75.9              1700.     153776
+# i abbreviated name: 1: pct_population_disadvantaged
