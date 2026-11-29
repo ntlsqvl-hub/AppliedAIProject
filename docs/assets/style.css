@@ -344,6 +344,71 @@ figcaption {
   color: var(--text-secondary);
 }
 
+.matrix-scroll {
+  overflow-x: auto;
+  margin: 0 0 8px;
+  border-radius: 8px;
+}
+
+.criteria-matrix {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 760px;
+  font-size: 13.5px;
+}
+
+.criteria-matrix th,
+.criteria-matrix td {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.criteria-matrix thead th {
+  background: var(--nav-bg);
+  color: var(--nav-text);
+  font-weight: 650;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+
+.criteria-matrix tbody th[scope="row"] {
+  background: var(--accent-light);
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.criteria-matrix tbody tr:nth-child(odd) td {
+  background: var(--bg-page);
+}
+.criteria-matrix tbody tr:nth-child(even) td {
+  background: var(--bg-surface);
+}
+
+.rating {
+  display: inline-block;
+  font-weight: 650;
+  font-size: 11.5px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-bottom: 4px;
+}
+.rating.strong { background: var(--accent-light); color: var(--accent); }
+.rating.moderate { background: #fdf0da; color: #9a6a16; }
+.rating.weak { background: #fbe4e3; color: #b23b3a; }
+.rating.mixed { background: #e6eefb; color: #35608f; }
+
+.rating.inferred::after {
+  content: " \2020";
+}
+
+.cell-note {
+  display: block;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
 footer {
   max-width: 1040px;
   margin: 0 auto;
