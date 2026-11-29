@@ -1,0 +1,767 @@
+[SOURCE: https://oig.dhs.gov/sites/default/files/assets/2025-02/OIG-25-18-Feb25.pdf]
+OIG-25-18 February 24, 2025
+FINAL REPORT
+FEMA Established a Process to Review Hermit’s          
+Peak Assistance Claims but Did Not Meet Required 
+Processing and Reporting Timeframes 
+         
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+Washington, DC 20528 | www.oig.dhs.gov 
+ 
+OIG Project No. 23-065-AUD-FEMA 
+ 
+ 
+February 24, 2025 
+ 
+MEMORANDUM FOR:  Cameron Hamilton 
+   
+  
+   
+Senior Official Performing the Duties of the Administrator 
+Federal Emergency Management Agency 
+FROM:  Joseph V. Cuffari, Ph.D.  
+  Inspector General  
+ 
+SUBJECT: FEMA Established a Process to Review Hermit’s Peak Assistance 
+Claims but Did Not Meet Required Processing and Reporting 
+Timeframes  
+ 
+Attached for your action is our final report, FEMA Established a Process to Review Hermit’s Peak 
+Assistance Claims but Did Not Meet Required Processing and Reporting Timeframes.  We 
+incorporated the formal comments provided by your office. 
+ 
+The report contains two recommendations aimed at improving FEMA’s ability to comply with the 
+Hermit’s Peak/Calf Canyon Fire Assistance Act.  Your office concurred with both 
+recommendations.   
+ 
+Based on information provided in your response to the draft report, we consider 
+recommendations 1 and 2 open and resolved.  Once your office has fully implemented the 
+recommendations, please submit a formal closeout letter to us within 30 days so that we may 
+close the recommendations.  The memorandum should be accompanied by evidence of 
+completion of agreed-upon corrective actions and of the disposition of any monetary amounts.    
+ 
+Please send your response or closure request to OIGAuditsFollowup@oig.dhs.gov.  
+ 
+Consistent with our responsibility under the Inspector General Act, we will provide copies of our 
+report to congressional committees with oversight and appropriation responsibility over the 
+Department of Homeland Security.  We will post the report on our website for public 
+dissemination. 
+ 
+Please contact me with any questions, or your staff may contact Kristen Bernard, Deputy 
+Inspector General, Audits, at (202) 981-6000.  
+ 
+Attachment 
+
+ 
+DHS OIG HIGHLIGHTS 
+           FEMA Established a Process to Review Hermit’s Peak Assistance       
+Claims but Did N
+ot Meet Required Processing and Reporting Timeframes 
+  
+ 
+www.oig.dhs.gov  OIG-25-18 
+ 
+ 
+What We Found 
+ 
+The Federal Emergency Management Agency’s (FEMA) Hermit’s 
+Peak/Calf Canyon Claims Office (Claims Office) established a 
+systematic claims process to ensure that all payments are made 
+in accordance with the Hermit’s Peak/Calf Canyon Fire 
+Assistance Act (the Act).  In January 2024, the Claims Office 
+published the Hermit’s Peak/Calf Canyon Claims Program and 
+Policy Guide, Version 1.0, defining key roles and responsibilities 
+related to accepting, reviewing, approving, and processing 
+claims.   
+ 
+However, the Claims Office did not always determine 
+compensation amounts within the 180-day timeframe required 
+by the Act.  We analyzed claims data from the week of August 18, 
+2024, and found that 13 percent of active claims were overdue.  
+This occurred because FEMA did not develop and implement a 
+staffing plan to ensure it hired enough staff to timely process 
+claims.  This inadequate staffing may continue to delay billions 
+of dollars from reaching current and future claimants.  
+ 
+Additionally, the Claims Office did not meet mandatory 
+Congressional reporting requirements because the reports were 
+not prioritized.  As a result, Congress was unable to provide 
+appropriate oversight of funds, and FEMA risks expending 
+appropriated funds without paying all valid claims. 
+ 
+FEMA Response 
+ 
+FEMA concurred with both recommendations.  Appendix B 
+contains FEMA’s management response in its entirety.  
+February 24, 2025 
+ 
+Why We Did This 
+Audit 
+ 
+Congress appropriated about $4 
+billion in funding to FEMA to 
+administer compensation for 
+individuals and businesses that 
+suffered losses resulting from the 
+2022 Hermit’s Peak/Calf Canyon Fire.  
+We conducted this audit to 
+determine whether FEMA’s Claims 
+Office established a systematic 
+process to ensure that all payments 
+are made in accordance with the 
+Hermit’s Peak/Calf Canyon Fire 
+Assistance Act. 
+ 
+What We 
+Recommend 
+ 
+We made two recommendations to 
+improve FEMA’s ability to comply 
+with the Hermit’s Peak/Calf Canyon 
+Fire Assistance Act.  
+ 
+ 
+For Further Information: 
+Contact our Office of Public Affairs at  
+(202) 981-6000, or email us at:  
+DHS-OIG.OfficePublicAffairs@oig.dhs.gov. 
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 1 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+Background 
+The 2022 Hermit’s Peak/Calf Canyon fire (the fire) 
+was the largest wildfire in New Mexico history (see 
+Figure 1).  The Federal Emergency Management 
+Agency (FEMA) estimated the fire burned over 
+300,000 acres and destroyed as many as 1,484 
+structures.  The fire was formed from the merger 
+of two wildfires.  The Hermit’s Peak fire began on 
+April 6, 2022, when the U.S. Forest Service lost 
+control of a prescribed burn.  The Calf Canyon fire 
+began on April 19, 2022, when an improperly 
+extinguished U.S. Forest Service burn operation 
+rekindled.  The two fires merged on April 27, 2022.  
+The U.S. Forest Service assumed responsibility for 
+the fire.  As a result of the fire, the President 
+declared a major disaster, 4652-DR-NM, on May 4, 
+2022. 
+ 
+On September 30, 2022, Congress passed the Hermit’s Peak/Calf Canyon Fire Assistance Act1 (the 
+Act), providing $2.5 billion to compensate victims of the fire.  The Act was intended to provide 
+persons2 who suffered losses from the fire with a simple, expedited process to submit a claim to 
+seek compensation from the U.S. Government.  In addition to directing FEMA to issue an interim 
+final rule within 45 days to process and pay claims, the Act established a 2-year deadline for 
+injured parties to submit claims.  Congress later extended the deadline to December 20, 2024.3  
+The Act limited damages to the actual compensatory damages measured by injuries suffered.  In 
+December 2022, Congress added $1.45 billion4 in funding, leading to a total of $3.95 billion 
+available to compensate persons injured by the fire.  As of September 17, 2024, the Hermit’s 
+Peak/Calf Canyon Claims Office (Claims Office) paid 9,9425 claims totaling $1.23 billion (31 
+percent of the appropriated funds), as shown in Table 1.   
+ 
+ 
+1 Pub. Law 117-180, Continuing Appropriations and Ukraine Supplemental Appropriations Act, 2023, Division G—
+Hermit’s Peak/Calf Canyon Fire Assistance Act. 
+2 The Act defines an injured person as an individual, regardless of citizenship, or Indian Tribe, corporation, Tribal 
+corporation, partnership, company, association, county, township, city, State, school district, or other non-Federal 
+entity (including a legal representative) that suffered injury resulting from the fire.   
+3 Pub. Law 118-83, Continuing Appropriations and Extensions Act, 2025. 
+4 Pub. Law 117-328, Consolidated Appropriations Act, 2023. 
+5 A claim is a signed proof of loss with supporting documentation. 
+Source: Hermit’s Peak/Calf Canyon Claims Office 
+Figure 1. Hermit’s Peak/Calf Canyon Fire 
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 2 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+Table 1. Appropriated Funds and Claims Office Payments 
+as of September 17, 2024 
+Amount 
+Appropriated 
+by Congress 
+Amount Paid to 
+Claimants 
+Appropriated 
+Funds 
+Remaining 
+$3.95 B $1.23 B $2.73 B 
+Source: Claims Office website as of September 17, 2024 
+ 
+On November 14, 2022, FEMA published an interim final rule, 44 Code of Federal Regulations 
+(C.F.R.) Part 296, which implemented the Act and required FEMA to establish a Claims Office to 
+receive, evaluate, process, and pay actual compensatory damages for injuries resulting from the 
+fire.  Starting in March 2023, FEMA established Claims Office locations at three New Mexico sites: 
+Las Vegas, Mora, and Santa Fe.  FEMA published the final rule on August 29, 2023, which 
+incorporated public comments and established procedures for claimants to seek compensation.  
+Before making compensation payments, the Act and final rule required the FEMA Administrator 
+to: 
+ 
+• determine claim amounts within 180 days of submission; 
+• determine whether the claimant is an injured person and whether the injury was a result 
+of the Hermit’s Peak/Calf Canyon fire; 
+• determine whether the claimant received insurance benefits related to the claim and 
+reduce the amount paid by the total insurance benefit;  
+• pay subrogation6 claims, to the extent practicable, only after paying claims submitted by 
+injured parties that are not insurance companies; and  
+• determine whether the damages in the claim were allowable and otherwise 
+uncompensated, to include costs from loss of property, business loss, or financial loss. 
+ 
+We conducted this audit to determine whether FEMA’s Claims Office established a systematic 
+process to ensure that all payments are made in accordance with the Act.  This is the first in a 
+series of audits to provide oversight of funding provided by the Act.   
+ 
+ 
+ 
+ 
+ 
+6 44 C.F.R. Part 296.4, Definitions, defines a subrogee as an insurer or other third party that has paid to a claimant 
+compensation for injury and is subrogated to any right that the claimant must receive payment under the Act. 
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 3 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+Results of Audit 
+The Claims Office Established a Systematic Process to Review Claims   
+The Claims Office established a systematic process to ensure that all payments are made in 
+accordance with the Act.  In January 2024, the Claims Office published the Hermit’s Peak/Calf 
+Canyon Claims Program and Policy Guide7 (Guide), Version 1.0, which defined key roles and 
+responsibilities to accept, review, approve, and process claims in accordance with the Act.  FEMA 
+published the Guide on its website to inform claimants, community members, and Claims Office 
+staff of the applicable policy guidelines for claims filed under the Act. 
+ 
+The Director of Operations for the New Mexico Joint Recovery Office8 is responsible for 
+overseeing staff who receive, evaluate, process, and pay claims at the aforementioned New 
+Mexico sites.  The Claims Office hired trusted members of the community as Navigators to work 
+directly with claimants to prepare claim packages.  The Claims Office used contracted licensed 
+insurance adjusters as claims reviewers to review Proof of Loss submissions and estimate loss 
+amounts.  A separate claims reviewer performs a quality control review to ensure Proof of Loss 
+determinations are supported.  Federal employees within the Claims Office are delegated 
+authority by the director as Authorized Officials to determine final payment amounts.  
+ 
+According to the Guide, the process begins when the claimant submits a Notice of Loss form.  The 
+Claims Office then assigns the claim to a Navigator who contacts the claimant to review the 
+Notice of Loss and verify the information on the form.  The claimant has up to 150 days after the 
+Notice of Loss is acknowledged9 to submit a completed Proof of Loss form (with documentation) 
+substantiating the claim.  The Claims Office has 180 days from the date the Notice of Loss is 
+acknowledged to process the claim and notify the claimant of compensation.  A Claims Reviewer 
+reviews the Proof of Loss form and the supporting documentation and prepares a summary with 
+the recommended compensation amount for each loss listed.  The Claims Office provides a 
+written decision to the claimant through a Letter of Determination.  The claimant has 120 days to 
+accept or reject the determination.  See Figure 2 for a flowchart of the claims process. 
+ 
+ 
+7 Hermit’s Peak/Calf Canyon Claims Program and Policy Guide, Version 1.1, was updated on May 15, 2024, with major 
+revisions to Section 10, Appeals & Arbitration of Claims. 
+8 With the establishment of the Claims Office in October 2022, all operational elements of the Claims Office were 
+unified under the Claims Office Director and Deputy Director, who reported to FEMA’s Office of Response and 
+Recovery, Recovery Directorate.  The New Mexico Joint Recovery Office was established in March 2024, and FEMA 
+transferred direction and oversight of claims processing to the Director of Operations for the New Mexico Joint 
+Recovery Office, who reports to the Deputy Regional Administrator of FEMA Region 6 in Denton, Texas. 
+9 Per 44 C.F.R. Part 296, § 296.5 (b), the Claims Office will provide the claimant with a written acknowledgement that 
+the claim has been filed and a claim number. 
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 4 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+Figure 2. Claims Office Process Flowchart 
+ 
+ 
+ 
+ 
+Source: Department of Homeland Security Office of Inspector General analysis of the Hermit’s 
+Peak/Calf Canyon Claims Program and Policy Guide 
+ 
+To help process claims, the Claims Office used the Claims and Loss Information Portal (CLIP) to 
+input and maintain claim information, log claim reviews, and track and report claim status.  The 
+system is intended to ensure accurate and timely execution of claims throughout the claim 
+lifecycle.   
+ 
+The Claims Office Did Not Determine Compensation Amounts within the 
+Required Timeframe 
+The Act requires FEMA to determine compensation amounts no later than 180 days after a claim 
+is submitted.  To meet this requirement, the Claims Office has 180 days from the date the Notice 
+of Loss was acknowledged to process the claim and notify the claimant of compensation.  
+However, the Claims Office did not always meet that requirement.  We analyzed CLIP system 
+data and the Weekly Claims Office Performance Summary report for the week of August 18, 2024, 
+Claimant submits Notice 
+of Loss
+Claims Office receives, 
+acknowledges and assigns 
+Notice of Loss
+Navigator works with 
+Claimant and Claims 
+Reviewer on Proof of Loss
+Claimants signs and 
+submits Proof of Loss for 
+adjudication
+Claims Reviewer 
+generates report with 
+recommendation
+Full report reviewed, 
+compensation 
+determined by 
+Authorized Official 
+Letter of Determination
+prepared and sent to 
+claimant
+ Decision regarding 
+acceptance of claim 
+determination or appeal
+Starts the 150-day and 
+180-day timelines 
+Start 
+ 1 
+ 2 
+3 
+ 4 
+ 5 
+6 
+ 7 
+Ends 150-day timeline 
+Ends 180-day timeline 
+ End 
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 5 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+and found that 13 percent of active claims were overdue.10  Specifically, for at least 1,50811 of 
+11,695 active claims in CLIP, it had been more than 180 days since the Notice of Loss was 
+acknowledged.  The requested claim amount for those active overdue claims was approximately 
+$4.3 billion.  We also found the number of overdue claims has continued to increase since 
+February 2024, when the Claims Office reported only 216 claims exceeding the 180-day 
+requirement.  See Figure 3 for weekly overdue claims between February and August 2024.  
+ 
+Figure 3. Weekly Overdue Claims between February and August 2024 
+ 
+ 
+ 
+Source: DHS OIG analysis of Weekly Claims Office Performance Summary reports between February 4, 
+2024, and August 18, 2024, and CLIP data 
+ 
+This occurred because FEMA did not develop and implement a staffing plan to ensure it hired 
+enough staff to process the claims in a timely manner.  According to a Claims Office official, FEMA 
+approved a total of 450 positions for the Claims Office but did not have assurance the staffing 
+levels were appropriate to meet current or future claim demands.   
+ 
+In February 2024, the Claims Office reorganized its staff into smaller teams to focus on overdue 
+claims.  It also implemented a weekly review process to monitor the overdue claims, 
+emphasizing the option of granting extensions to allow claimants additional time to support a 
+claim and prevent the claim from becoming overdue.   
+ 
+Although the Claims Office has taken steps to improve its processes, the number of overdue 
+claims increased steadily during our audit, as illustrated in Figure 3.  By not making claim 
+determinations within 180 days, the Claims Office is hindering the recovery efforts of those 
+ 
+10 A claim is overdue when the Claims Office exceeds 180 days from the Notice of Loss to notify the claimant of 
+approved compensation amounts. 
+11 The Weekly Claims Office Performance Summary, week of August 18, 2024, reported 1,423 overdue claims.  
+However, based on our analysis of CLIP data an additional 85 claims should have been reported, totaling 1,508 
+overdue claims.  
+ -
+ 200
+ 400
+ 600
+ 800
+ 1,000
+ 1,200
+ 1,400
+ 1,600
+4-Feb
+11-Feb
+18-Feb
+25-Feb
+3-Mar
+10-Mar
+17-Mar
+24-Mar
+31-Mar
+7-Apr
+14-Apr
+21-Apr
+28-Apr
+5-May
+12-May
+19-May
+26-May
+2-Jun
+9-Jun
+16-Jun
+23-Jun
+30-Jun
+7-Jul
+14-Jul
+21-Jul
+28-Jul
+4-Aug
+11-Aug
+18-Aug
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 6 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+impacted and is exposing FEMA to potential litigation for failing to meet statutory deadlines.  
+Claimants experiencing prolonged delays may seek legal recourse, further straining FEMA’s 
+resources and reputation.  Additionally, inadequate staffing may continue to delay billions of 
+dollars from reaching current and future claimants in a timely manner. 
+   
+FEMA Did Not Meet the Reporting Requirements in the Act 
+FEMA did not provide required annual and quarterly reports to Congress in accordance with the 
+Act.  The Act requires the FEMA Administrator to submit annual reports to Congress beginning on 
+November 14, 2023; these reports must list each claim amount, a brief description of the claim, 
+and the status or disposition of the claim.  Additionally, the Act requires the FEMA Administrator 
+to submit the Claims Office’s obligations and expenditures reports to Congress on December 30, 
+2022, and every 90 days thereafter until funds are expended.   
+ 
+As of October 30, 2024, 351 days after the required date, the Claims Office had not submitted the 
+required annual report to Congress.  Additionally, the Claims Office did not provide any quarterly 
+reports to Congress until February 28, 2024, 425 days after the first report was required.  See 
+Table 2 for the status of the reporting requirements.  
+Table 2. FEMA Quarterly and Annual Report Timeline 
+Report Date Required Date Submitted Days Late 
+Annual Report  November 14, 2023   Not Submitted 351 
+Quarterly 
+Reports December 30, 2022 February 28, 202412 425 
+Source: DHS OIG analysis of the Act and inquiries to Claims Office leadership  
+ 
+This occurred because the Claims Office did not prioritize reporting to Congress.  A Claims Office 
+official stated that reporting was not a priority of leadership, which instead focused on setting up 
+the Claims Office and establishing the program.  According to a Claims Office official, they began 
+planning the annual report in November 2023 and provided a draft report to FEMA leadership in 
+December of 2023, but the report was not made available to Congress at the conclusion of this 
+audit.   
+ 
+Because FEMA did not meet reporting milestones, Congress was unable to provide appropriate 
+oversight of funds expended by the Claims Office over the past 2 years.  This is especially 
+concerning considering that FEMA reported it is at risk for expending all Congressionally 
+ 
+12 The FEMA Administrator submitted the Claims Office Fiscal Year 2023 Obligations and Expenditures report, which 
+included all 2023 quarterly reports, and the Fiscal Year 2024 Quarter 1 Obligations and Expenditures report on 
+February 28, 2024.   
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 7 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+appropriated funds before it can complete payments for all valid claims.  According to an 
+actuarial report commissioned by FEMA in August 2024, an additional $1 billion in funding may 
+be necessary to satisfy all claims under the Act.13  This potential $1 billion shortfall in funding 
+represents a quarter of the total funding provided by Congress in 2022.   
+ 
+Recommendations 
+Recommendation 1: We recommend the New Mexico Joint Recovery Office Director of 
+Operations develop and implement a comprehensive staffing plan to evaluate and ensure that 
+current staffing levels are adequate for processing claims within the timeframe mandated by the 
+Hermit’s Peak/Calf Canyon Fire Assistance Act. 
+ 
+Recommendation 2: We recommend the Administrator of FEMA publish an annual claims status 
+report to Congress, on time, as required.   
+ 
+Management Comments and OIG Analysis 
+FEMA provided management comments on a draft of this report.  We included the comments in 
+their entirety in Appendix B.  We also received technical comments from FEMA on the draft 
+report, and we revised the report as appropriate.  FEMA concurred with both recommendations, 
+and we consider both recommendations open and resolved.  A summary of FEMA’s responses to 
+the recommendations and our analysis follows. 
+ 
+FEMA Response to Recommendation 1: Concur.  FEMA Region 6 (which includes the New Mexico 
+Joint Recovery Office) agrees with the importance of developing and implementing a 
+comprehensive staffing plan.  In addition to past and ongoing hiring efforts, FEMA Region 6 will 
+develop and implement a comprehensive staffing plan to evaluate and ensure that current 
+staffing levels are adequate for processing claims within the timeframe mandated by the Act.  
+Estimated completion date: June 30, 2025. 
+ 
+OIG Analysis: FEMA’s actions are responsive to the recommendation.  This recommendation will 
+remain open and resolved until we receive evidence FEMA developed and implemented a 
+comprehensive staffing plan to evaluate and ensure staffing levels are adequate. 
+ 
+FEMA Response to Recommendation 1: Concur.  FEMA, led by the Claims Office, will provide 
+Congress the annual claims status report as part of the fiscal year 2024 Annual Congressional 
+Report as required in the Act, subject to further guidance and requirements from both DHS and 
+the Office of Management and Budget, as appropriate.  Moving forward, FEMA will ensure that 
+ 
+13 The Financial Statement Liability Progress Report as of August 5, 2024, reported a total of $4.951 billion in 
+estimated actuarial liability. 
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 8 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+the annual claims status report is provided to Congress, as appropriate.  Estimated completion 
+date: August 29, 2025. 
+ 
+OIG Analysis: FEMA’s actions are responsive to the recommendation.  This recommendation will 
+remain open and resolved until we receive evidence FEMA published an annual claims status 
+report to Congress.   
+  
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 9 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+Appendix A: 
+Objective, Scope, and Methodology 
+The Department of Homeland Security Office of Inspector General was established by the 
+Homeland Security Act of 2002 (Pub. L. No. 107−296) by amendment to the Inspector General Act 
+of 1978.  
+ 
+We audited FEMA’s Hermit’s Peak/Calf Canyon Fire Assistance Claims Office’s claims process.  
+The objective of our audit was to determine whether FEMA’s Claims Office established a 
+systematic process to ensure that all payments are made in accordance with the Act.   
+ 
+We assessed internal controls related to FEMA’s design of a systematic process to receive, 
+evaluate, process, and pay actual compensatory damages for injuries suffered from the fire.  To 
+determine whether FEMA designed a systematic process, we reviewed requirements in the Act 
+and related regulations14 and compared them to FEMA’s Hermit’s Peak/Calf Canyon Program and 
+Policy Guide and related job aids and checklists.  To observe FEMA’s staff process claims, we 
+visited three Claims Office sites in New Mexico: Santa Fe, Las Vegas, and Mora.  We interviewed 
+FEMA senior officials responsible for programmatic decisions, as well as Claims Office officials 
+and staff responsible for policies, processes, and control activities, including: 
+ 
+FEMA Headquarters, Washington, DC 
+• Recovery Directorate Assistant Administrator 
+• Senior Advisor to the Administrator 
+ 
+Claims Offices at Santa Fe, Mora, and Las Vegas, New Mexico 
+• Chief Operating Officer, Deputy Director, and Senior Advisor 
+• Senior Counsel and Counsel 
+• Policy Section Chief 
+• Branch Chief, Recovery Analytics Division 
+• System of Record, Data & Training, Customer Experience, and Continuous Improvement 
+Lead 
+• Advocate 
+• Claims Intake 
+• Two Navigators 
+• Three Claims Reviewers 
+• One Quality Control Reviewer 
+• Two Authorizing Officials 
+ 
+14 Hermit’s Peak/Calf Canyon Fire Assistance Act, Public Law 117-180; Consolidated Appropriations Act, 2023, Public 
+Law 117-328; Continuing Appropriations and Extensions Act, 2025, Public Law 118-83; and Hermit’s Peak/Calf 
+Canyon Fire Assistance, 44 C.F.R. Part 296. 
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 10 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+• Two Site Leads 
+• Las Vegas Water Plant Officials 
+ 
+We relied on data from CLIP to determine the number of active and paid claims that exceeded 
+180 days.  We performed limited data reliability procedures and determined the data was 
+accurate and complete for the purposes of our audit findings and conclusions. 
+        
+We conducted this audit from February through August 2024 pursuant to the Inspector General 
+Act of 1978, 5 U.S.C. §§ 401–424, and according to generally accepted government auditing 
+standards.  Those standards require that we plan and perform the audit to obtain sufficient, 
+appropriate evidence to provide a reasonable basis for our findings and conclusions based on 
+our audit objectives.  We believe that the evidence obtained provides a reasonable basis for our 
+findings and conclusions based on our audit objectives.  
+ 
+DHS OIG’s Access to FEMA Information 
+FEMA delayed OIG’s request for direct access to the data contained in the Hermit’s Peak/Calf 
+Canyon CLIP.  OIG requested access to CLIP on March 22, 2024, and FEMA provided OIG with 
+direct access more than 4 months later.    
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 11 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+Appendix B: 
+FEMA Comments on the Draft Report 
+ 
+
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 12 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 13 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 14 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 15 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+  
+
+ 
+ 
+ 
+ 
+ 
+www.oig.dhs.gov 16 OIG-25-18 
+ 
+ 
+ 
+OFFICE OF INSPECTOR GENERAL 
+U.S. Department of Homeland Security 
+ 
+Appendix C: 
+Report Distribution  
+Department of Homeland Security 
+ 
+Secretary  
+Deputy Secretary 
+Chief of Staff 
+Deputy Chiefs of Staff 
+General Counsel 
+Executive Secretary 
+Director, GAO/OIG Liaison Office 
+Under Secretary, Office of Strategy, Policy, and Plans 
+Assistant Secretary for Office of Public Affairs 
+Assistant Secretary for Office of Legislative Affairs 
+FEMA New Mexico Joint Recovery Office Director of Operations 
+FEMA Audit Liaison 
+ 
+Office of Management and Budget 
+ 
+Chief, Homeland Security Branch 
+DHS OIG Budget Examiner 
+ 
+Congress 
+ 
+Congressional Oversight and Appropriations Committees 
+ 
+Additional Information
+To view this and any other DHS OIG reports, Please visit our website: www.oig.dhs.gov
+For further information or questions, please contact the DHS OIG Office of Public Affairs via email: 
+DHS-OIG.OfficePublicAffairs@oig.dhs.gov
+DHS OIG Hotline
+To report fraud, waste, abuse, or criminal misconduct involving U.S. Department of Homeland 
+Security programs, personnel, and funds, please visit: www.oig.dhs.gov/hotline
+If you cannot access our website, please contact the hotline by phone or mail:
+Call: 1-800-323-8603
+U.S. Mail:
+Department of Homeland Security
+Office of Inspector General, Mail Stop 0305
+Attention: Hotline
+245 Murray Drive SW
+Washington, DC 20528-0305

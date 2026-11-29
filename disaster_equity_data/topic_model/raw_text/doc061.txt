@@ -1,0 +1,47 @@
+[SOURCE: https://www.gao.gov/products/gao-21-140]
+GAO-21-140
+Published: Feb 02, 2021. Publicly Released: Feb 02, 2021.
+
+Fast Facts
+
+FEMA obligated more than $11 billion through 4 grant programs that fund state and local hazard mitigation efforts (e.g., elevating homes and building tornado-safe rooms) for FY 2010 to 2018. The agency awarded about 88% of this amount through 2 grant programs that award grants post-disaster.
+
+However, state and local officials report that the grant application process is complex and lengthy. FEMA intends to review the process, but has no documented plans to do so. Also, FEMA has developed training and guidance resources for applicants, but they can be hard to find on FEMA's website.
+
+We made 6 recommendations to address these and other issues.
+
+Highlights
+
+What GAO Found
+
+From fiscal years 2010 through 2018, the Federal Emergency Management Agency (FEMA) obligated over $11 billion through four grant programs that fund state and local hazard mitigation efforts. FEMA awarded about 88 percent of this amount through the two grant programs that fund hazard mitigation post-disaster.
+
+State and local officials from selected jurisdictions reported challenges with FEMA's hazard mitigation grant programs. Specifically, officials GAO interviewed from 10 of the 12 jurisdictions said grant application processes were complex and lengthy. To address this, FEMA officials augmented guidance and began monitoring application review time frames for one program and said they intend to assess two other programs to identify opportunities to streamline. However, they did not have a documented plan for doing so. By developing and implementing a plan to identify ways to streamline applications and reviews for all four programs, FEMA could reduce barriers to investments in hazard mitigation. Officials from eight of the 12 jurisdictions also cited challenges with applicants' technical capacity to successfully apply for grants. To address this, FEMA developed training and guidance, but GAO found that these resources are listed on different parts of its website and can be difficult for state and local officials to locate. Creating a centralized inventory of resources could improve applicant capacity to successfully develop mitigation projects and apply for grants.
+
+FEMA has assessed some effects of grant-funded hazard mitigation projects, but could expand efforts and better share results. FEMA uses benefit-cost analysis, which estimates the benefits over the life of a project, and post-disaster loss avoidance studies, which estimate project benefits from actual hazard events, to assess project effects. However, the loss avoidance studies have been limited to hurricanes, floods, and tornados, and have not assessed wildfires, winter storms, or other disasters. FEMA officials stated that they would like to expand these studies but do not have specific plans to do so. In addition, FEMA requires some states to assess the effectiveness of their mitigation projects, but does not share these studies. Developing a plan to conduct loss avoidance studies for other hazards and sharing the state studies could help FEMA and stakeholders make better informed mitigation investment decisions.
+
+Why GAO Did This Study
+
+The rising number of natural disasters and increasing reliance on federal assistance are key sources of federal fiscal exposure. FEMA has four grant programs to increase disaster resilience through hazard mitigation projects.
+
+The Additional Supplemental Appropriations for Disaster Relief Act, 2019, included a provision for GAO to review the federal response to disasters in 2018. This report addresses 1) FEMA's use of grants to support hazard mitigation; 2) challenges reported by selected jurisdictions applying for grants; and 3) how FEMA has assessed the effects of its hazard mitigation projects and shared the results.
+
+GAO analyzed FEMA's grant data for fiscal years 2010 through 2018 to capture the most complete recent data, conducted nongeneralizable site visits with 12 state and local jurisdictions selected to capture a range of grant funding levels and hazards, reviewed FEMA grant documents, and interviewed FEMA mitigation officials.
+
+Recommendations
+
+GAO is making six recommendations, including that FEMA develop a plan to assess and streamline its hazard mitigation grant programs, create a centralized inventory of related resources, develop a plan to conduct more loss avoidance studies, and share state studies on hazard mitigation effectiveness. The Department of Homeland Security concurred with our recommendations.
+
+Recommendation 1: The Administrator of FEMA should establish a plan with time frames to develop pre-calculated benefits for additional project types, where appropriate. Status: Closed - Implemented. FEMA had taken some steps to make it easier for state and local jurisdictions to complete benefit-cost analyses, including developing pre-calculated benefits for certain project types, but did not have a plan to expand this to additional project types.
+
+Recommendation 2: The Administrator of FEMA should establish a plan with time frames to assess PA, HMGP, FMA, and BRIC hazard mitigation grant processes to identify and implement steps to reduce the complexity of and time required for grant applications, including steps to facilitate the use of funding from more than one FEMA mitigation grant program on a project. Status: Closed - Implemented. Officials interviewed from 10 of 12 state and local jurisdictions said FEMA grant application processes were complex and lengthy.
+
+Recommendation 3: The Administrator of FEMA should create a centralized inventory of hazard mitigation resources on the FEMA website. Status: Closed - Implemented. FEMA had developed resources to help hazard mitigation applicants, but the resources could be difficult to locate and there was no centralized inventory. In June 2022, FEMA finished re-designing portions of their website to centralize resources.
+
+Recommendation 4: The Administrator of FEMA should develop a plan for conducting future loss avoidance studies to ensure they can include more hazard types. Status: Closed - Implemented. Of FEMA's 22 loss avoidance studies conducted over the past 20 years, 15 focused on flooding, six on hurricanes, and one on a tornado disaster; none focused on wildfire, earthquakes, or winter storms.
+
+Recommendation 5: The Administrator of FEMA should ensure that as new methods and metrics to assess the effectiveness of hazard mitigation are developed, FEMA officials consider opportunities to adopt common methods and metrics across all of its hazard mitigation programs. Status: Closed - Implemented. FEMA developed a Grant Effectiveness Council Charter in April 2021 to establish a consistent performance measurement and evaluation operating model for all FEMA grant programs.
+
+Recommendation 6: The Administrator of FEMA should publicly share pre-calculated benefits studies and state developed records of effectiveness, such as by posting them to its website. Status: Closed - Implemented. FEMA had not shared studies that informed its pre-calculated benefits decisions for certain hazard mitigation project types, nor states' own records of effectiveness for FEMA-supported investments.
+
+Topics: Homeland Security, Communities, Disaster relief, Disaster resilience, Disasters, Emergency management, Flood insurance, Floods, Grant applications, Grant programs, Hazard mitigation, Homeland security, Hurricanes, Project management, Public assistance programs

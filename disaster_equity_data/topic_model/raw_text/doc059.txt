@@ -1,0 +1,31 @@
+[SOURCE: https://headwaterseconomics.org/natural-hazards/flooding/femas-bric-program-continues-to-fund-innovative-risk-reduction-but-community-capacity-limits-access/]
+FEMA's BRIC program continues to fund innovative risk reduction - but community capacity limits access - Headwaters Economics
+
+Headwaters Economics has analyzed the latest project selections announced by the Federal Emergency Management Agency for its Building Resilient Infrastructure and Communities (BRIC) grant program. This is the third year of selections for BRIC funding, a program that supports projects across the United States that reduce natural disaster risks and build climate resilience.
+
+This year's BRIC grants total nearly $2.3 billion, a marked increase from the program's $791 million (in 2022 dollars) in inaugural funding. BRIC has designated money for state allocation projects, tribal projects, management costs, and competitive national grants. In this year's national competition, FEMA selected 124 projects in 36 states, the District of Columbia, American Samoa, and the Karuk Tribe in California.
+
+Among key findings:
+- The geographic distribution was very uneven. Half the states collectively received less than 5% of this year's BRIC funding.
+- 78% of this year's BRIC funding went to East and West Coast states, compared to 22% that went to interior and Gulf Coast states.
+- One-quarter of the projects selected in this year's national competition were in counties that had received a BRIC grant in previous years.
+- Over the three years of the BRIC program, only 13% of counties (18 of the 138 counties) with funded projects have Rural Capacity Index scores below the national median.
+- In this year's national competition, 3% of funding ($50 million) went to projects in low-capacity counties, and 83% ($1.5 billion) went to projects in high-capacity counties.
+
+FEMA received more than $4.6 billion in funding requests in Year 3 but was only able to fund $2.3 billion, demonstrating that demand for mitigation far outstrips FEMA's current budget.
+
+Geographic distribution of BRIC grants: 78% of funding went to East and West Coast states vs. 22% to interior and Gulf Coast states. Every state except West Virginia received funding. The bottom 25 states based on distributions collectively received less than 5% of all BRIC funding. 25% of Year 3 national-competition projects were in counties that had already received a BRIC grant in Year 1 or 2. Great Plains states (ND, SD, NE, KS, OK) secured only 1.5% of Year 3 funding despite the expanded budget.
+
+Capacity barriers prevent access to BRIC: FEMA BRIC applications are complicated and time consuming to develop and submit. Communities most successful at securing BRIC grants tend to be higher-capacity, larger cities. In the national competition for Year 3, seven low-capacity counties received national competition grants totaling $50 million, compared to 70 high-capacity counties securing $1.5 billion.
+
+Strategies to improve access to BRIC and build capacity:
+- Simplify applications (citing USFS's Community Wildfire Defense Grant tool as a model for reducing administrative burden)
+- Reduce or waive grant match requirements for more communities (citing Texas's Infrastructure Resiliency Fund as a state-level model)
+- Increase state allocations (FEMA raised the state allocation pool from $678,000 per state in Year 1 to $2 million in Year 3)
+- Create more technical assistance for low-capacity communities
+- Invest in local and state mitigation capacity via FEMA's Emergency Management Performance Grant
+- Fund regional organizations and multi-jurisdictional projects
+- Address the root causes of low capacity (decades of disinvestment)
+- Expand and diversify mitigation funding beyond competitive grants (direct allocations, formula grants, block grants)
+
+Data sources and methods: BRIC application and funding data are from FEMA for fiscal years 2020, 2021, and 2022, including state allocations, tribal set-asides, and national competition applications (not U.S. territories). Dollars adjusted for inflation to 2022 dollars. Community capacity data are from Headwaters Economics' Rural Capacity Map. This analysis does not include proposals funded by FEMA's Flood Mitigation Assistance (FMA) program, which totaled more than $711 million in FY2022, with top recipients Texas ($206.6M), Louisiana ($148.3M), North Dakota ($70.2M), California ($58.9M), and New Jersey ($50.8M).

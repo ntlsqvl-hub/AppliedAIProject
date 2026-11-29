@@ -1,0 +1,74 @@
+id,state,title,dominant_topic,gamma
+doc001,Louisiana,"Gov. John Bel Edwards, testimony before the House Committee on Oversight and Government Reform",2,0.8440879974797858
+doc002,Louisiana,"Louisiana Office of Community Development, ""Non-Federal Cost Share Match Program"" guidance",1,0.25646551724137934
+doc003,Louisiana,"DHS OIG, ""Louisiana Did Not Properly Oversee a $706.6 Million Hazard Mitigation Grant Program Award for Work on Louisiana Homes,""",5,0.47981317289423686
+doc004,Louisiana,LA congressional delegation letters on FEMA PA cost-share adjustment after Hurricane Laura,1,0.4897186147186147
+doc005,Louisiana,Louisiana House Concurrent Resolution No. 3,1,0.2672018348623853
+doc006,Louisiana,"Gov. John Bel Edwards, Proclamation No. 165 JBE 2021",1,0.3713592233009709
+doc007,Louisiana,"""Scalise, Louisiana Delegation Call on President Biden to Support Disaster Relief""",1,0.4511363636363636
+doc008,Louisiana,"Louisiana Legislative Auditor, HMGP reimbursement performance audit, Jul–Dec 2022",6,0.5320053715308863
+doc009,Louisiana,"Gov. Jeff Landry, Executive Order/Proclamation JML 24-142",8,0.21012269938650308
+doc010,Kentucky,"""Kentucky Congressional Delegation Supports Governor's Request for Disaster Declaration,""",1,0.7041484716157205
+doc011,Kentucky,"Gov. Andy Beshear, State of Emergency Declaration — Western Kentucky Tornadoes",1,0.38602015113350124
+doc012,Kentucky,"GAO-22-104039, ""Disaster Recovery: Additional Actions Needed to Identify and Address Potential Recovery Barriers""",8,0.4459549071618037
+doc013,Kentucky,"FEMA Press Release HQ-22-090, major disaster declaration for Kentucky (DR-4663-KY)",1,0.27717391304347827
+doc014,Kentucky,"KY Dept. of Military Affairs, Division of Emergency Management, ""SFY2023 Necessary Government Expenditures""",8,0.30946969696969695
+doc015,Kentucky,"KY Public Protection Cabinet, ""Team Eastern Kentucky Flood Relief Fund — Program Guidelines""",1,0.21627697841726617
+doc016,Kentucky,"KY General Assembly, 2022 Third Extraordinary Session (HB1/SB1), creating EKSAFE fund (~$213M)",4,0.7761440696037872
+doc017,Kentucky,"HB 157 (2023 Regular Session), ""AN ACT relating to urban search and rescue...""",1,0.3925855513307985
+doc018,Kentucky,"""Kentucky's Congressional Delegation Urges Major Disaster Declaration for Recent Severe Storms,""",1,0.5840807174887892
+doc019,Kentucky,"""Members of Kentucky Congressional Delegation Support Governor's Request for Federal Major Disaster Declaration,""",1,0.633399209486166
+doc020,Kentucky,"SCR 67 (2025 Regular Session), Disaster Prevention and Resiliency Task Force",8,0.3584010840108401
+doc021,Kentucky,"""Kentucky's Congressional Delegation Supports Governor's Request for Expedited Major Disaster Declaration,""",1,0.6011627906976744
+doc022,Kentucky,"""President Trump Approves Expedited Major Disaster Declaration for Kentucky,""",1,0.5198412698412699
+doc023,Kentucky,"HB 544 (2025), ""SAFE 4860"" flood-aid fund",1,0.4537691401648999
+doc024,Kentucky,"KY Legislative Research Commission, Disaster Prevention and Resiliency Task Force — Final Recommendations Memo",4,0.3746276067527309
+doc025,Mississippi,"S.755, Emergency Water Infrastructure Improvements Act of 2021",1,0.3901006711409396
+doc026,Mississippi,$20 million Jackson water allocation in H.R. 6833 (FY2023 Continuing Resolution),1,0.4344405594405594
+doc027,Mississippi,"House Oversight Committee, Thompson/Maloney press release requesting GAO review of federal water-utility disaster support",1,0.4215867158671587
+doc028,Mississippi,"Gov. Tate Reeves, State of Emergency declaration",1,0.35828025477707004
+doc029,Mississippi,"""Miss. Delegation Urges Biden to Approve Federal Disaster Declaration for Mississippi,""",1,0.742741935483871
+doc030,Mississippi,"""Miss. Delegation Urges Biden to Approve Federal Disaster Declaration for Mississippi""",1,0.7191455696202531
+doc031,Mississippi,"""Miss. Delegation Urges Trump to Approve Federal Disaster Declaration for Mississippi,""",1,0.7641955835962145
+doc032,New Mexico,"Hermit's Peak/Calf Canyon Fire Assistance Act, Public Law 117-180, §136",7,0.9112092939804431
+doc033,New Mexico,"DHS OIG-25-18, ""FEMA Established a Process to Review Hermit's Peak Assistance Claims but Did Not Meet Required Processing and Reporting Timeframes""",5,0.746245893946504
+doc034,New Mexico,"GAO-25-106862, ""Wildfires: Additional Actions Needed to Address FEMA Assistance Challenges""",8,0.4200892857142857
+doc035,New Mexico,New Mexico Senate Bill 6 (2023),1,0.33520900321543406
+doc036,New Mexico,"Heinrich/Lujan/Leger Fernández press release, ""Heinrich, Leger Fernández, Luján Demand FEMA Fix Hermit's Peak Claims Failures, Pay Survivors Now""",5,0.3668300653594771
+doc037,New Mexico,"FEMA, Hermit's Peak/Calf Canyon Fire Assistance Interim Final Rule",5,0.8160745872641509
+doc039,Oklahoma,"Gov. Mary Fallin and Cherokee Nation, joint SBA disaster declaration request",1,0.44486404833836857
+doc040,Oklahoma,"GAO-21-140, ""Disaster Resilience: FEMA Should Take Additional Steps to Streamline Hazard Mitigation Grants...""",8,0.6041996830427893
+doc041,Oklahoma,"""Oklahoma Congressional Delegation United in Call for Federal Disaster Relief After June 17 Storm,""",1,0.7265432098765432
+doc042,Oklahoma,"Oklahoma Legislature, HB 2912 & HB 2913",1,0.5317307692307692
+doc043,Oklahoma,"Office of Sen. James Lankford, press release on OK delegation disaster-declaration request",1,0.7303459119496856
+doc044,Oklahoma,"Gaylord News / Black Wall Street Times, ""FEMA restructuring could leave out Tornado Alley""",1,0.3972902097902098
+doc045,Oklahoma,"Oklahoma Dept. of Emergency Management, ""Mitigation"" program page",8,0.3728693181818182
+doc046,Oklahoma,"GAO-26-107774, ""FEMA: Billions in Building Resilient Infrastructure and Communities Subgrants Remain Unawarded""",3,0.9737133282751644
+doc047,Oklahoma,"Gov. Kevin Stitt, Executive Order 2026-17",1,0.5346153846153846
+doc048,West Virginia,"WV delegation letter, Northern Panhandle flood declaration expansion",1,0.6834935897435898
+doc051,West Virginia,WV delegation letter requesting FEMA PA cost-share increase to 90%,1,0.5347222222222222
+doc052,West Virginia,"Gov. Jim Justice, State of Emergency — 18 counties",1,0.533625730994152
+doc053,West Virginia,"HUD OIG / DOJ, Horne LLP False Claims Act settlement ($1,207,600)",5,0.169953596287703
+doc054,West Virginia,"Gov. Jim Justice, State of Emergency — Cabell/Putnam/Roane counties",1,0.442090395480226
+doc055,West Virginia,"Gov. Jim Justice, State of Emergency — all 55 counties",1,0.3893939393939394
+doc057,West Virginia,Joint Legislative Interim Committee on Flooding presentation,2,0.30287569573283857
+doc058,West Virginia,WV delegation letter re August 2023 flooding,1,0.4706572769953052
+doc059,West Virginia,"Headwaters Economics, ""FEMA's BRIC Program Continues to Fund Innovative Risk Reduction but Community Capacity Limits Access""",3,0.5068922305764411
+doc060,West Virginia,WV delegation letter re April 2024 storms,1,0.6197916666666666
+doc061,Arkansas,GAO-21-140,8,0.5820126782884311
+doc062,Arkansas,"Headwaters Economics, ""Capacity-limited states still struggle to access FEMA BRIC grants""",3,0.4821087786259542
+doc063,Arkansas,"Arkansas Division of Emergency Management, Hazard Mitigation Grants page",8,0.38446969696969696
+doc064,Arkansas,"Gov. Sarah Huckabee Sanders, Executive Order — Governor's Disaster Response and Recovery Fund disbursement",1,0.5425257731958762
+doc065,Arkansas,"""Arkansas Delegation Supports Governor's Request for Major Disaster Declaration,""",1,0.6021241830065359
+doc066,Arkansas,"Gov. Sanders, amended Executive Order 23-20 — additional $4M disaster funding",1,0.5040106951871658
+doc067,Arkansas,"""Arkansas Lawmakers Ask President Trump to Reconsider Disaster Declaration Denial,""",1,0.5973557692307693
+doc068,Arkansas,"H.R. 4669, ""Fixing Emergency Management for Americans (FEMA) Act of 2025""",8,0.8100882414734926
+doc069,Arkansas,"Rep. Bruce Westerman, weekly column, ""Protecting Arkansas Communities in the Wake of Natural Disasters""",1,0.34125
+doc070,Alabama,"FEMA, ""Alabama Severe Storms, Straight-line Winds, and Tornadoes"" (DR-4419-AL)",8,0.23515625
+doc071,Alabama,"Rep. Terri Sewell, ""Rep. Sewell Leads Alabama Delegation in Letter Urging President Biden to Increase Federal Cost Share for FEMA Public Assistance to 100%""",1,0.523972602739726
+doc072,Alabama,"Sen. Katie Britt, ""Senator Katie Britt, Alabama Delegation Secure 100% Federal Cost Share Increase for FEMA Assistance""",1,0.49142156862745096
+doc073,Alabama,GAO-21-140,8,0.6216323296354992
+doc074,Alabama,GAO-26-107774,3,0.9793405412240769
+doc075,Alabama,"State of Alabama, Single Audit of Federal Award Programs, Report 26-367",6,0.9116996297299738
+doc076,Alabama,"Alabama Administrative Code r. 320-1-1-.03 (""Funding"")",8,0.30489864864864863
+doc077,Alabama,"Code of Alabama 1975 § 31-9-81, Alabama Disaster Recovery Fund",8,0.2936320754716981

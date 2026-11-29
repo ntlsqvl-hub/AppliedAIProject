@@ -1,0 +1,45 @@
+[SOURCE: https://www.gao.gov/products/gao-22-104039]
+GAO-22-104039
+Published: Dec 15, 2021. Publicly Released: Dec 15, 2021.
+
+Fast Facts
+
+Some disaster survivors—specifically people living in low-income neighborhoods or rural isolated areas, people of color, and people with disabilities—have problems accessing disaster assistance programs and recovery resources.
+
+We found that most federal recovery programs in our review did not collect or analyze demographic data from applicants to specifically identify potential access barriers that survivors face.
+
+We recommended that disaster assistance agencies work together on a plan that specifies the data needed to help more equitably serve disaster survivors and create processes to routinely identify and address access barriers.
+
+What GAO Found
+
+Limited research exists on the relationship between disaster outcomes and the six federal recovery programs included in this GAO review: the Federal Emergency Management Agency's (FEMA) Individual Assistance and Public Assistance programs, National Flood Insurance Program, and Hazard Mitigation Grant Program; the Small Business Administration's (SBA) Disaster Loan program; and Housing and Urban Development's (HUD) Community Development Block Grant-Disaster Recovery. The design of the nine available studies did not allow GAO to draw conclusions about causal relationships between federal disaster recovery programs and overall recovery outcomes. Of the studies that were available, GAO grouped the findings into two categories: (1) socioeconomic outcomes and (2) community resilience outcomes. Our review of socioeconomic studies suggested that outcomes of disaster assistance for individual programs may be uneven across communities. This review also suggested that federal programs may enhance community resilience and prevent flood-related fatalities for vulnerable residents.
+
+Limited research exists on the relationship between participation in select federal recovery programs and individual, community, and program characteristics. However, GAO found that some studies and stakeholder perspectives provided insight into the relationships between socioeconomic, demographic, community, and programmatic characteristics and participation. For example, a study of counties in one state found greater levels of flood mitigation in communities with larger tax revenues and larger budgets for emergency management. In addition, officials representing states said larger cities can hire a third party to manage disaster recovery, but small towns and rural areas may lack resources to contract for disaster recovery services. Similarly, an official representing tribal nations told GAO that not all tribal nations have sufficient funding to develop emergency management departments, which can be a barrier to accessing federal resources. Further, representatives from voluntary organizations told GAO that conditions of socioeconomic vulnerability—such as lower-income households or homelessness—may present barriers to participating in federal recovery programs.
+
+Some of the six federal recovery programs in this report have taken some actions that could help officials identify and address potential access barriers and disparate outcomes. However, programs lack key information—data and analysis—that would allow them to examine patterns and indicators of potential access barriers and disparate recovery outcomes. Moreover, the programs have not taken action to determine (1) the universe of data needed to support this kind of analysis; and (2) sources and methods to obtain those data when the programs do not already collect them, including overcoming key challenges. These programs also lacked routine, interagency processes to address such barriers within or across recovery programs on an ongoing basis. Systematic efforts to collect and analyze data, and routine, interagency processes to address any identified access barriers or disparate outcomes, would help ensure equal opportunity to participate in disaster recovery in a meaningful way. Such actions would be consistent with the National Disaster Recovery Framework and recent governmentwide equity initiatives.
+
+Why GAO Did This Study
+
+Disasters affect numerous American communities and cause billions of dollars of damage. Many factors affect individual and community recovery. Recently, federal actions have focused on equitable administration of federal recovery assistance.
+
+Members of Congress asked GAO to report on the impact of federal disaster recovery programs on various societal groups. This report addresses (1) research findings on recovery outcomes related to select federal programs, (2) research findings and recovery stakeholder perspectives on participation in select federal recovery programs, and (3) the extent to which federal disaster recovery agencies have taken actions to identify and address potential access barriers and disparate outcomes.
+
+GAO conducted a literature review to summarize key research findings and interviewed state, tribal, and nonprofit recovery stakeholders to gain their perspectives. GAO analyzed program documentation and interviewed federal program officials from the six federal programs selected because of their historically large obligations for disaster recovery.
+
+Recommendations
+
+GAO recommends that FEMA, HUD, and SBA lead an interagency effort to develop (1) a plan to ensure use of comprehensive information and (2) processes to identify and address access barriers and disparate outcomes. FEMA and SBA concurred. HUD did not agree or disagree with the recommendations, but officials stated they would work with federal recovery partners on these issues.
+
+The FEMA Administrator should, in coordination with the SBA Associate Administrator of the Office of Disaster Assistance and the HUD Assistant Secretary for Community Planning and Development, develop, with input from key recovery partners, and implement an interagency plan to help ensure the availability and use of quality information that includes (1) information requirements, (2) data sources and methods, and (3) strategies for overcoming information challenges—to support federal agencies involved in disaster recovery in identifying access barriers or disparate outcomes.
+
+The FEMA Administrator should coordinate with the SBA Associate Administrator of the Office of Disaster Assistance and the HUD Assistant Secretary for Community Planning and Development to design and establish routine processes to be used within and across federal disaster recovery programs to address identified access barriers and disparate outcomes on an ongoing basis.
+
+The HUD Assistant Secretary for Community Planning and Development should, in coordination with the FEMA Administrator and SBA, develop, with input from key recovery partners, and implement an interagency plan to help ensure the availability and use of quality information to support federal agencies involved in disaster recovery in identifying access barriers or disparate outcomes.
+
+The HUD Assistant Secretary for Community Planning and Development should coordinate with the FEMA Administrator and SBA to design and establish routine processes to be used within and across federal disaster recovery programs to address identified access barriers and disparate outcomes on an ongoing basis. HUD established an Equity Team within its Office of Disaster Recovery to expand data collection, evaluate CDBG-DR implementation processes and identify improvements, provide technical assistance to CDBG-DR grantees, and evaluate quarterly performance reports.
+
+The SBA Associate Administrator of the Office of Disaster Assistance should, in coordination with the FEMA Administrator and the HUD Assistant Secretary for Community Planning and Development, develop, with input from key recovery partners, and implement an interagency plan to help ensure the availability and use of quality information to support federal agencies involved in disaster recovery in identifying access barriers or disparate outcomes.
+
+The SBA Associate Administrator of the Office of Disaster Assistance should coordinate with the FEMA Administrator and the HUD Assistant Secretary for Community Planning and Development to design and establish routine processes to be used within and across federal recovery programs to address identified access barriers and disparate outcomes on an ongoing basis. To help reduce access barriers in rural communities, SBA implemented the Disaster Assistance for Rural Communities Act in June 2023, which simplified the process for SBA disaster declaration in rural communities, and established Portable Loan Outreach Centers to enable recovery teams to deploy to low-capacity communities.
+
+Topics: Homeland Security, Communities, Disaster recovery, Disaster relief, Disaster resilience, Disasters, Emergency management, Federal agencies, Federal assistance programs, Flood insurance, Floods, Grant programs, Hazard mitigation, Public assistance programs, Small business
