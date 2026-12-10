@@ -165,7 +165,6 @@ a:hover {
 .content .section-note {
   color: var(--text-secondary);
   font-size: 0.9062rem;
-  max-width: 68ch;
   margin: 0 0 24px;
 }
 
@@ -496,35 +495,9 @@ figcaption {
 }
 
 .step-body {
-  margin: 0 0 14px;
+  margin: 0;
   font-size: 0.9375rem;
   line-height: 1.65;
-}
-
-.step-note {
-  font-size: 0.8438rem;
-  line-height: 1.55;
-  border-radius: 6px;
-  padding: 10px 14px;
-  margin-bottom: 8px;
-}
-
-.step-note:last-child {
-  margin-bottom: 0;
-}
-
-.step-note.challenge {
-  background: #fdf0da;
-  color: #6b4a10;
-}
-
-.step-note.action {
-  background: var(--accent-light);
-  color: #1f4a2a;
-}
-
-.step-note strong {
-  color: inherit;
 }
 
 /* ---- Interactive case-study map ---- */
