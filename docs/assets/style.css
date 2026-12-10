@@ -302,6 +302,26 @@ figcaption {
   border-radius: 4px;
 }
 
+.option-detail {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 10px 0 0;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.option-detail li {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.option-detail strong {
+  color: var(--text-primary);
+}
+
 .criteria-list {
   list-style: none;
   counter-reset: criteria;
