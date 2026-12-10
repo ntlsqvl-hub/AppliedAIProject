@@ -19,10 +19,11 @@ covered by this guide.
 ## Pipeline overview
 
 ```
-1. Pull raw data  →  2. Aggregate to state level  →  3. Build figures/tables  →  4. Qualitative case studies  →  5. Website
-   (OpenFEMA,          (aggregate.R)                  (figures/, docs/            (77 documents,                 (docs/)
-    CEJST, EJSCREEN,                                    scripts/)                   topic model)
-    Federal Register)
+1. Pull raw data  →  2. Aggregate to state level  →  3. Build figures/tables/analysis  →  4. Qualitative case studies  →  5. Website
+   (OpenFEMA,          (aggregate.R)                  (figures/, national_analysis/,        (77 documents,                 (docs/)
+    CEJST, EJSCREEN,                                   outcomes_evidence/, docs/scripts/)     topic model)
+    Federal Register,
+    NRI)
 ```
 
 Every stage recomputes its outputs from source data rather than hardcoding
@@ -89,19 +90,33 @@ the documented URLs; everything under 40MB is committed.
 - **R packages required**: `dplyr`, `gridExtra`, `grid`, `readr`
 
 ### Funding-vs-vulnerability figure
-- **Status**: drafted, **not yet committed to the repository** — held pending review as of this writing. If present, it lives at `disaster_equity_data/figures/`.
+- **Status**: committed (`disaster_equity_data/figures/`).
 - **Script**: `funding_vs_vulnerability.R`
-- **Inputs**: `aggregated/openfema_funding_by_state_2017_2026.csv` and `aggregated/cejst_by_state.csv`, filtered to Louisiana, Kentucky, Mississippi, Oklahoma, West Virginia, Arkansas
-- **Outputs**: `funding_vs_vulnerability.png` (side-by-side bar chart, states ordered by vulnerability) and `_table.csv`
+- **Inputs**: `aggregated/openfema_funding_by_state_2017_2026.csv` and `aggregated/cejst_by_state.csv`, filtered to all 8 case-study states (Louisiana, Kentucky, Mississippi, Oklahoma, West Virginia, Arkansas, New Mexico, Alabama)
+- **Outputs**: `funding_vs_vulnerability.png` (two-panel chart, states ordered by vulnerability: a vulnerability bar chart + a log-scaled per-capita funding lollipop chart — a lollipop, not a bar, because `geom_col()` can't render on a log-scaled axis) and `_table.csv`
 - **R packages required**: `readr`, `dplyr`, `ggplot2`, `gridExtra`, `grid`, `scales`
-- **Key finding**: Oklahoma (73.2% population in disadvantaged tracts, the most vulnerable of the six) receives $1.36B total / $345 per capita; Louisiana (50.5%, the least vulnerable of the six) receives $14.74B / $3,161 per capita.
+- **Key finding**: Oklahoma (73.2% population in disadvantaged tracts, the most vulnerable of the eight) receives $345 per capita, near the bottom of the set; Alabama has the lowest per-capita funding of all eight ($178) despite high vulnerability; Kentucky (45.8%) is the least vulnerable of the eight, not Louisiana (50.5%) — a correction from an earlier draft of this figure; Louisiana receives far more per capita than any other state in the set ($3,161).
+
+### National-scale analysis (50 states + DC)
+- **Status**: committed (`disaster_equity_data/national_analysis/`).
+- **Script**: `national_analysis.R`
+- **What it does**: extends the 8-state comparison above to every state and territory, testing whether the funding-vs-vulnerability mismatch is a general national pattern or specific to the 8 chosen states, and runs the disaster-count and NRI-severity controls described under "Evidence composition" above.
+- **Key finding**: no significant national relationship between vulnerability and per-capita funding (r = -0.06, 50 states + DC); a weak, borderline-significant one appears once disaster *count* is controlled for, but FEMA's National Risk Index (a severity-weighted alternative) does not work as a control at all — see the folder's README for the full account, including a pooled-territories artifact that initially produced the opposite (wrong) sign.
+
+### Outcomes/effectiveness evidence (does mitigation funding actually work, once spent?)
+- **Status**: committed (`disaster_equity_data/outcomes_evidence/`).
+- **What it does**: a literature-based check (not a new dataset) on a question the rest of the pipeline doesn't address — this project otherwise measures *allocation* (who gets how much), not *effectiveness* (did the money that was spent actually reduce future losses).
+- **Key finding**: national mitigation-funding effectiveness is well-established and positive (NIBS 2019: ~$6 avoided in future losses per $1 of federal mitigation grant spending; an earlier 2005 study found ~$4-to-$1), but FEMA's own loss-avoidance studies only cover 3 of many hazard types (hurricanes, floods, tornadoes — not wildfire, earthquake, or winter storm), and no state-specific effectiveness study was found for any of the 8 case-study states. The synthesis: the mitigation mechanism itself works when deployed — this project's documented equity problem is about who gets access to it, not whether it's a sound investment.
 
 ---
 
 ## 4. Qualitative case studies (77 documents, 8 states)
 
 - **File**: [`disaster_equity_data/state_case_study_sources.md`](disaster_equity_data/state_case_study_sources.md)
-- **State selection**: states were chosen from the quantitative funding-vs-vulnerability pattern, now cross-checked against each state's national percentile rank (see `national_analysis/`). Original six: three with relatively high CEJST vulnerability and high federal funding (Louisiana, Kentucky, Mississippi) and three with high vulnerability but comparatively low funding (Oklahoma, West Virginia, Arkansas). Two more were added once the national ranking was computed: New Mexico (5th most vulnerable nationally, 78th-percentile funding — high-vulnerability/high-funding) and Alabama (7th most vulnerable, 8th-percentile funding — the single starkest mismatch in the set).
+- **State selection — how "low-funding" vs. "high-funding" was actually determined**: two different methods were used at two different stages of the project, and it's worth being explicit about both rather than treating the 8-state split as one uniform method.
+  - **Original six (first pass, relative comparison only)**: all six were chosen for relatively high CEJST vulnerability (% of state population in a disadvantaged census tract), then split into two groups of three by comparing their own OpenFEMA per-capita funding (2017–2026, PA + HMA combined) *against each other* — not against the full national distribution, which hadn't been computed yet at this stage. The actual split: Louisiana ($3,161/capita), Kentucky ($520), and Mississippi ($421) were the three higher-funded of the six; Oklahoma ($345), West Virginia ($385), and Arkansas ($297) were the three lower-funded. The gap between the lowest "high-funding" state (Mississippi, $421) and the highest "low-funding" state (West Virginia, $385) is narrow — about 9% — so this grouping should be read as "relatively higher/lower within this specific six-state set," not as a sharp, independently-validated threshold.
+  - **Alabama and New Mexico (second pass, true national percentile)**: added later using each state's actual percentile rank in the full 50-state-plus-DC per-capita funding distribution (computed in `national_analysis/`, median ≈ $428/capita). This is a different, stricter method than the one above. New Mexico ranks at the 78th percentile nationally (high-funding) while being the 5th-most-vulnerable state nationally — New Mexico and Louisiana are the only two of the eight that solidly clear the national median. Alabama ranks at the 9.8th percentile nationally — the lowest per-capita funding of all eight case-study states, and one of the lowest in the entire country — while being the 7th-most-vulnerable state nationally, making it the single starkest documented mismatch in the set.
+  - **Caveat worth flagging**: by the *national* percentile standard (the stricter of the two methods), Mississippi (49th percentile) and Kentucky (58.8th percentile) are both close to the median, not clear national outliers on the "high-funding" side — their "high-funding" label only holds up relative to the other members of the original six. Oklahoma (35.3rd percentile), West Virginia (43.1st), and Arkansas (27.5th) are more convincingly below-median nationally. Alabama and New Mexico remain the two cleanest national-percentile cases in either direction.
 - **Document selection method**: for each state, targeted research (GAO.gov, congress.gov, agency press releases, state legislature records, congressional delegation press releases) for primary-source documents addressing cost/fiscal feasibility, political feasibility, and administrative complexity, restricted to documents published 2017–2026. Only sources that could be independently verified as real (a working URL with matching title/date/content) were included; unverifiable leads are listed separately in each state's "not verified / excluded" note rather than cited as fact. Alabama and New Mexico were researched identically to the original six, in a separate later pass.
 - **AI-assisted research disclosure**: this corpus was assembled with the help of AI subagents conducting web research in parallel, one per state. Each agent was instructed to report only sources it could directly confirm and to flag (not guess at) anything it could not verify. All sources in the file carry real, checkable URLs; a human (the repo owner, with Claude's assistance) reviewed and compiled the consolidated list, but did not independently re-verify every URL after the fact. Treat this corpus as a well-sourced starting point for the eight-state comparison, not an exhaustive or independently audited census of all relevant documents.
 - **Scope restriction**: the file was later filtered to 2017–2026 only, dropping older Katrina-era (2005–2009) sources that had been included in an earlier draft; see the file's own revision note.
@@ -116,9 +131,9 @@ the documented URLs; everything under 40MB is committed.
 - **What this does and doesn't mean**: this is a limitation on claims the *qualitative* corpus is evidence for — administrative complexity, political feasibility, and cost/fiscal feasibility, per the sourcing note above — not on the project's equity-impact claims. A state's position in the funding-vs-vulnerability comparison (`figures/funding_vs_vulnerability.R`, `national_analysis/`) comes from CEJST and OpenFEMA, independent administrative data unaffected by this corpus's composition. What's weaker for a state like Mississippi is any claim about *why* or *how* its funding mismatch plays out administratively or politically — that claim rests on politicians' own framing of their state's need rather than on an independent audit, since no audit exists in its corpus. Treat this as a reason to qualify specific criterion claims per state, not as a reason to discount the underlying equity pattern.
 
 ### Topic model
-- **Status**: drafted, **not yet committed to the repository** — held pending review as of this writing. If present, it lives at `disaster_equity_data/topic_model/`.
+- **Status**: committed (`disaster_equity_data/topic_model/`).
 - **Scope note**: re-fit on the full 77-document, 8-state corpus (originally fit on the first 62 documents/6 states only; re-run after Alabama and New Mexico were added). 73 of the 77 documents were recovered — 4 could not be fetched (one New Mexico source is permanently unreachable; two West Virginia legislature sources were unreachable due to what looks like a temporary server outage; see the folder's README).
-- **A data bug was caught and fixed during this re-fit**: an initial attempt tried to reuse already-fetched text from the original 62-document run by copying files to their shifted post-renumbering IDs; that copy step clobbered content across ~33 documents (all of Oklahoma, West Virginia, and Arkansas, plus two Alabama citations). This was caught by hashing every file for duplicate content, not by inspection — the corrupted version had produced a plausible-looking but wrong finding (a new "boilerplate" topic, dominant-topic share dropping from 60% to 30%). All 33 were deleted and re-fetched from their real source URLs; see the folder's README for the full account.
+- **A data-integrity bug was caught and fixed during this re-fit** (file-copy collisions corrupted ~33 documents during reconciliation; all were deleted, re-fetched, and verified) — see the folder's README for the full account.
 - **Method**: Latent Dirichlet Allocation (`topicmodels` package, Gibbs sampling, k=8 topics, seed=42), fit on the full text of 73 case-study documents (fetched directly from their source URLs, not from the one-paragraph summaries in `state_case_study_sources.md`)
 - **Scripts**: `parse_manifest.py` (extracts document URLs from the sources file), `fetch_documents.py` (downloads and extracts text; a handful required manual browser-based recovery from bot-blocked sources and will not be reproduced by this script alone — see the folder's README for which ones and why), `topic_model.R` (fits the model), `categorize_sources.py` (the evidence-composition check below)
 - **R packages required**: `tm`, `topicmodels`, `tidytext`, `dplyr`, `stringr`, `readr`, `tidyr`
@@ -130,7 +145,7 @@ the documented URLs; everything under 40MB is committed.
 ## 5. Website
 
 - **Where**: `docs/`, published via GitHub Pages at https://ntlsqvl-hub.github.io/AppliedAIProject/
-- **Pages**: `index.html` (home — data overview table, links to this repository's data files) and `sources.html` (methodology — how each dataset was obtained from its origin, with external links)
+- **Pages** (4): `index.html` (home — data overview table, an interactive map of the 8 case-study states, links to this repository's data files), `analysis.html` (the 5 policy alternatives, the 5 ranked criteria, and the scored criteria matrix), `action-guide.html` (the project walked through Bardach's eight-step policy-analysis framework, with implementation challenges and key actions for the target audience), and `sources.html` (methodology — how each dataset was obtained from its origin, with external links)
 - **To preview locally**: `cd docs && python3 -m http.server 8000`, then open `http://localhost:8000/`
 - **Auto-deploys**: any push to `main` that touches `docs/` rebuilds the live site within 1–2 minutes; no separate publish step.
 

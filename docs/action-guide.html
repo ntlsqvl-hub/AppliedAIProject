@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Action Guide &middot; Disaster Recovery Equity Project</title>
+<meta name="description" content="This project's findings walked through Bardach's eight-step policy-analysis framework, with implementation challenges and key actions for emergency management officials and legislators.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;650;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="navbar-inner">
+    <a class="brand" href="index.html">Disaster Recovery Equity Project</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="analysis.html">Analysis</a>
+      <a href="action-guide.html" class="active">Action Guide</a>
+      <a href="sources.html">Sources</a>
+      <a href="https://github.com/ntlsqvl-hub/AppliedAIProject" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-header" id="top">
+    <p class="eyebrow">For emergency management officials &amp; legislators</p>
+    <h1>The eight-step analysis, and what to do with it</h1>
+    <p class="section-note">
+      This project follows Bardach's "Eightfold Path" policy-analysis framework (Eugene Bardach
+      &amp; Eric Patashnik, <em>A Practical Guide for Policy Analysis</em>) end to end. Below is each
+      step applied to this project specifically, plus an implementation challenge and a concrete
+      action for the audience this project is written for &mdash; state/local emergency management
+      officials and legislators deciding how to allocate climate-resilience and disaster-recovery
+      funding.
+    </p>
+  </section>
+
+  <section class="content">
+    <ol class="step-list">
+
+      <li class="step">
+        <div class="step-head"><span class="step-num">1</span><h2>Define the problem</h2></div>
+        <p class="step-body">
+          Federal disaster-recovery mechanisms may allocate funding in ways that don't track
+          community vulnerability &mdash; leaving the communities least able to recover on their own
+          with comparatively little federal support. This project tested that as a specific, falsifiable
+          claim rather than assuming it: nationally, a state's CEJST vulnerability does <strong>not</strong>
+          significantly predict its per-capita federal funding, in either direction (r&nbsp;=&nbsp;-0.06,
+          50 states&nbsp;+&nbsp;DC). The real, documented problem is narrower and sharper than a national
+          rule: specific states &mdash; Oklahoma, Alabama, and others in this project's 8-state corpus
+          &mdash; show a clear, sourced mismatch, even though it isn't a universal pattern.
+        </p>
+        <div class="step-note challenge">
+          <strong>Implementation challenge:</strong> FEMA doesn't collect demographic data on its own
+          applicants (<a href="https://www.gao.gov/products/gao-22-104039" target="_blank" rel="noopener">GAO-22-104039</a>),
+          so the agency most responsible for this problem can't measure its own disparate impact directly.
+        </div>
+        <div class="step-note action">
+          <strong>Key action:</strong> don't wait for FEMA to generate this data. Compare your own
+          state's OpenFEMA per-capita funding against its CEJST or National Risk Index score now &mdash;
+          both are public, and this project's <a href="https://github.com/ntlsqvl-hub/AppliedAIProject/tree/main/disaster_equity_data" target="_blank" rel="noopener">pipeline</a> shows exactly how.
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><span class="step-num">2</span><h2>Assemble the evidence</h2></div>
+        <p class="step-body">
+          This project combines quantitative federal data (OpenFEMA, CEJST, EJSCREEN, FEMA's National
+          Risk Index) with a 77-document qualitative corpus across the 8 case-study states. Critically,
+          the evidence base was itself audited for reliability, not just collected: a
+          <a href="https://github.com/ntlsqvl-hub/AppliedAIProject/blob/main/disaster_equity_data/topic_model/categorize_sources.py" target="_blank" rel="noopener">source-type check</a>
+          found that some states' documentation leans heavily on self-interested political communication
+          (delegation letters asking for federal help) with little independent verification, while others
+          include federal Inspector General or GAO audits alongside it.
+        </p>
+        <div class="step-note challenge">
+          <strong>Implementation challenge:</strong> Mississippi's case rests on 5 delegation
+          letters out of 7 documents, with zero independent oversight material &mdash; a real limit on
+          what can be claimed about <em>why</em> its funding gap exists, even though the gap itself
+          (measured independently via CEJST/OpenFEMA) is solid.
+        </div>
+        <div class="step-note action">
+          <strong>Key action:</strong> when building a funding or reform case, pair your own political
+          advocacy (letters, declarations) with an independent data point wherever one exists &mdash; a
+          state auditor's report, a GAO finding, an Inspector General review. Advocacy plus independent
+          verification is a stronger case than advocacy alone.
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><span class="step-num">3</span><h2>Construct the alternatives</h2></div>
+        <p class="step-body">
+          Five alternatives were constructed: (A) status quo, (B) PA/HMA cost-share formula reform,
+          (C) vulnerability-targeted BRIC reform, (D) a hybrid combining equity-weighted aid with
+          mandated pre-disaster investment, and (E) state-level match-relief funds. Full descriptions
+          are on the <a href="analysis.html">Analysis page</a>.
+        </p>
+        <div class="step-note challenge">
+          <strong>Implementation challenge:</strong> Option D illustrates a real risk in alternative
+          design &mdash; combining two separately-plausible mechanisms can compound each one's
+          weaknesses (cost, speed) rather than cancel them out. It scores worse on 4 of 5 criteria than
+          either of its component ideas would alone.
+        </div>
+        <div class="step-note action">
+          <strong>Key action:</strong> state and local officials don't have to wait for federal action
+          on B, C, or D. Option E (state-level match-relief funds) is actionable unilaterally and
+          already has real precedent in 5 of this project's 8 case-study states &mdash; see the
+          <a href="index.html#map">interactive map</a> for which ones.
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><span class="step-num">4</span><h2>Select the criteria</h2></div>
+        <p class="step-body">
+          Five criteria, explicitly ranked rather than treated as equal: equity impact, administrative
+          complexity, speed of implementation, political feasibility, and cost/fiscal feasibility. The
+          full ranking rationale is on the <a href="analysis.html">Analysis page</a>.
+        </p>
+        <div class="step-note challenge">
+          <strong>Implementation challenge:</strong> ranking equity impact first is a value choice, not
+          a neutral technical one. A legislature that weights cost containment above all would score
+          these same five alternatives differently using the exact same evidence.
+        </div>
+        <div class="step-note action">
+          <strong>Key action:</strong> before adopting this project's ranking wholesale, state your own
+          criteria weights explicitly (ideally in a recorded vote or committee record) &mdash; the
+          <a href="analysis.html">scoring matrix</a> is a tool to plug your own priorities into, not a
+          fixed verdict.
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><span class="step-num">5</span><h2>Project the outcomes</h2></div>
+        <p class="step-body">
+          A separate check (not previously part of this project) asked whether mitigation funding, once
+          actually spent, translates into effective recovery or risk reduction &mdash; a different
+          question from whether it's allocated fairly. The answer, per the
+          <a href="https://www.nibs.org/projects/natural-hazard-mitigation-saves-2019-report" target="_blank" rel="noopener">National Institute of Building Sciences' 2019 study</a>
+          (funded by FEMA and HUD): yes, strongly &mdash; about $6 in avoided future losses per $1 of
+          federal mitigation grant spending, nationally. But FEMA's own loss-avoidance studies, per
+          <a href="https://www.gao.gov/products/gao-21-140" target="_blank" rel="noopener">GAO-21-140</a>,
+          only cover 3 hazard types (hurricanes, floods, tornadoes) of the many FEMA funds. The honest
+          synthesis: <strong>the mitigation mechanism itself works when deployed &mdash; the documented
+          equity problem is about who gets access to it, not whether it's a sound investment.</strong>
+          Full writeup: <a href="https://github.com/ntlsqvl-hub/AppliedAIProject/tree/main/disaster_equity_data/outcomes_evidence" target="_blank" rel="noopener">outcomes_evidence</a>.
+        </p>
+        <div class="step-note challenge">
+          <strong>Implementation challenge:</strong> none of FEMA's loss-avoidance evidence covers
+          wildfire, earthquake, or winter storm &mdash; so a wildfire-mitigation investment (relevant to
+          this project's own New Mexico case study) can't point to a FEMA-generated effectiveness
+          figure the way a flood or hurricane project can.
+        </div>
+        <div class="step-note action">
+          <strong>Key action:</strong> when projecting benefits for a specific mitigation investment,
+          check whether FEMA's own loss-avoidance evidence actually covers your hazard type before
+          citing a national benefit-cost ratio as if it applies uniformly. For uncovered hazards, say so
+          explicitly rather than borrowing a number from a different hazard type.
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><span class="step-num">6</span><h2>Confront the trade-offs</h2></div>
+        <p class="step-body">
+          The <a href="analysis.html">scored criteria matrix</a> makes the central trade-off explicit:
+          Option C (vulnerability-targeted BRIC reform) scores <em>Strong</em> on equity impact &mdash;
+          the top-ranked criterion &mdash; but <em>Weak</em> on both administrative complexity and
+          speed. Option B (cost-share reform) is the reverse: only <em>Moderate</em> on equity, but
+          <em>Strong</em> on complexity, speed, and political feasibility, with three real precedents
+          already enacted via existing FEMA authority.
+        </p>
+        <div class="step-note challenge">
+          <strong>Implementation challenge:</strong> the most equity-effective option is also the
+          slowest and most administratively demanding &mdash; exactly the combination most likely to
+          stall in a legislative session with limited attention and a reactive political environment
+          (59% of this project's case-study corpus is delegation letters requesting a declaration, not
+          structural reform proposals).
+        </div>
+        <div class="step-note action">
+          <strong>Key action:</strong> don't treat this as either/or. The matrix supports pursuing B
+          (fast, feasible, already has precedent) as a near-term measure while building toward C (the
+          structural equity fix) on a longer legislative timeline.
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><span class="step-num">7</span><h2>Decide</h2></div>
+        <p class="step-body">
+          What this project's own criteria matrix supports, read in the order the criteria are ranked:
+          <strong>pursue B now, build toward C over a longer horizon, and pursue E (state-level
+          match-relief funds) in parallel regardless of federal action</strong> &mdash; E requires no
+          federal cooperation and already has precedent in 5 of 8 case-study states. D is not
+          recommended on this evidence: it compounds the weaknesses of B and C rather than combining
+          their strengths. This is a reasoned reading of the matrix on the Analysis page, not an
+          independent new claim &mdash; a legislature with different criteria weights (step 4) could
+          reasonably reach a different sequencing.
+        </p>
+        <div class="step-note challenge">
+          <strong>Implementation challenge:</strong> E's own case-study evidence shows a real risk: West
+          Virginia's and Alabama's match-relief funds were authorized by statute but never capitalized
+          &mdash; exactly the lower-capacity states most likely to need this option can also be the
+          least likely to fund it without a separate push.
+        </div>
+        <div class="step-note action">
+          <strong>Key action:</strong> if pursuing E, pair the authorizing legislation with a funding
+          mechanism in the same bill (as Oklahoma and Kentucky did), rather than authorizing a fund and
+          appropriating to it separately &mdash; the gap between those two steps is where West Virginia's
+          and Alabama's versions stalled.
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="step-head"><span class="step-num">8</span><h2>Tell your story</h2></div>
+        <p class="step-body">
+          This project's own deliverables are the demonstration of this step: a decision memo with a
+          technical appendix, this public site, and a fully reproducible GitHub repository where every
+          figure traces back to a script and a source. For this audience specifically, transparent
+          sourcing isn't just an academic nicety &mdash; officials and legislators who can show their
+          work when a funding request is challenged are in a stronger position than those who can't.
+        </p>
+        <div class="step-note challenge">
+          <strong>Implementation challenge:</strong> policy audiences are time-constrained. A 190-line
+          methodology guide is not what gets read in a 10-minute committee hearing or a budget markup.
+        </div>
+        <div class="step-note action">
+          <strong>Key action:</strong> use the one-page <a href="analysis.html">criteria matrix</a> as
+          the leave-behind document for time-constrained meetings, and the full
+          <a href="https://github.com/ntlsqvl-hub/AppliedAIProject/blob/main/METHODOLOGY.md" target="_blank" rel="noopener">methodology guide</a>
+          as backup when a staffer, reporter, or skeptical colleague asks "how do you know that."
+        </div>
+      </li>
+
+    </ol>
+  </section>
+</main>
+
+<footer>
+  Disaster Recovery Equity Project &middot;
+  <a href="https://github.com/ntlsqvl-hub/AppliedAIProject" target="_blank" rel="noopener">Source repository</a>
+</footer>
+
+</body>
+</html>

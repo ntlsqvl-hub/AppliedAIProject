@@ -6,9 +6,11 @@
 
 **Data sources**: OpenFEMA (Public Assistance and Hazard Mitigation funding), mirrors of EJSCREEN and CEJST (vulnerability indicators), FEMA's National Risk Index, and the Federal Register.
 
+**Case studies**: 8 states (Louisiana, Kentucky, Mississippi, Oklahoma, West Virginia, Arkansas, New Mexico, Alabama), backed by 77 qualitative source documents — see `disaster_equity_data/state_case_study_sources.md`.
+
 **Intended product**: decision memo with technical appendix.
 
-**Project website**: https://ntlsqvl-hub.github.io/AppliedAIProject/
+**Project website**: https://ntlsqvl-hub.github.io/AppliedAIProject/ (4 pages: Home, Analysis, Action Guide, Sources)
 
 **To reproduce any result in this repo, start with [METHODOLOGY.md](METHODOLOGY.md)** — it's the single entry point tying every pipeline stage to the exact script/command that produces it, in order.
 
@@ -24,8 +26,9 @@ AppliedAIProject/
 │   ├── figures/              # The flagship funding-vs-vulnerability figure + script
 │   ├── national_analysis/    # 50-state regression testing the equity-impact claim
 │   ├── topic_model/          # LDA topic model + source-type/evidence-quality check
+│   ├── outcomes_evidence/    # Does mitigation funding actually work once spent?
 │   └── state_case_study_sources.md   # The 77-document qualitative corpus
 ├── federal_register_extreme_weather/ # EPA rules mentioning extreme weather/community
-├── docs/                     # The GitHub Pages site (Home / Analysis / Sources)
+├── docs/                     # The GitHub Pages site (Home / Analysis / Action Guide / Sources)
 └── In Class Exercises/       # Unrelated coursework, not part of this project
 ```
