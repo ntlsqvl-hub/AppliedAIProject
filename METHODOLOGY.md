@@ -97,6 +97,14 @@ the documented URLs; everything under 40MB is committed.
 - **R packages required**: `readr`, `dplyr`, `ggplot2`, `gridExtra`, `grid`, `scales`
 - **Key finding**: Oklahoma (73.2% population in disadvantaged tracts, the most vulnerable of the eight) receives $345 per capita, near the bottom of the set; Alabama has the lowest per-capita funding of all eight ($178) despite high vulnerability; Kentucky (45.8%) is the least vulnerable of the eight, not Louisiana (50.5%) — a correction from an earlier draft of this figure; Louisiana receives far more per capita than any other state in the set ($3,161).
 
+### Disaster timeline (8 case-study states)
+- **Status**: committed (`disaster_equity_data/figures/`).
+- **Script**: `disaster_timeline.R`
+- **Inputs**: the raw OpenFEMA PA and HMA pulls in `data/openfema/` (not the state-level aggregates used elsewhere — this needs per-disaster declaration dates, which only the raw pulls have)
+- **Outputs**: `disaster_timeline.png` (also copied to `docs/assets/` for the website) and `disaster_timeline_table.csv` — one row per declared disaster per case-study state, with declaration date, hazard type, and combined PA+HMA federal funding
+- **Caveat**: HMA dollars are matched to a PA record by disaster number; a disaster with HMA funding but no matching PA record in this pull is undercounted.
+- **R packages required**: `readr`, `dplyr`, `jsonlite`, `ggplot2`, `scales`
+
 ### National-scale analysis (50 states + DC)
 - **Status**: committed (`disaster_equity_data/national_analysis/`).
 - **Script**: `national_analysis.R`
@@ -145,7 +153,8 @@ the documented URLs; everything under 40MB is committed.
 ## 5. Website
 
 - **Where**: `docs/`, published via GitHub Pages at https://ntlsqvl-hub.github.io/AppliedAIProject/
-- **Pages** (4): `index.html` (home — data overview table, an interactive map of the 8 case-study states, links to this repository's data files), `analysis.html` (the 5 policy alternatives, the 5 ranked criteria, and the scored criteria matrix), `action-guide.html` (the project walked through Bardach's eight-step policy-analysis framework, with implementation challenges and key actions for the target audience), and `sources.html` (methodology — how each dataset was obtained from its origin, with external links)
+- **Pages** (5): `index.html` (home — data overview table, an interactive map of the 8 case-study states, links to this repository's data files), `analysis.html` (the 4 policy alternatives, the 5 ranked criteria, and the scored criteria matrix), `mechanics.html` (how a disaster becomes a federal dollar, a timeline of the case-study states' declared disasters, and an interactive cost-share calculator), `action-guide.html` (the project walked through Bardach's eight-step policy-analysis framework, applied to this project specifically), and `sources.html` (methodology — how each dataset was obtained from its origin, with external links)
+- **Accessibility**: the site's green accent color and muted-text color were both adjusted to meet WCAG AA contrast (4.5:1) against every background they appear on, verified by computing contrast ratios directly rather than eyeballing them.
 - **To preview locally**: `cd docs && python3 -m http.server 8000`, then open `http://localhost:8000/`
 - **Auto-deploys**: any push to `main` that touches `docs/` rebuilds the live site within 1–2 minutes; no separate publish step.
 

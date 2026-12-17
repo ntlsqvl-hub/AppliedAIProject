@@ -4,11 +4,11 @@
   --nav-bg: #2f6b3a;
   --nav-bg-dark: #244f2b;
   --nav-text: #f3f9f1;
-  --accent: #3f8f52;
+  --accent: #347644;
   --accent-light: #e5f3e0;
   --text-primary: #1f2a22;
   --text-secondary: #51604f;
-  --text-muted: #7c897a;
+  --text-muted: #687467;
   --border: #d9ead3;
 }
 
@@ -627,6 +627,141 @@ figcaption {
   .map-wrap {
     grid-template-columns: 1fr;
   }
+}
+
+/* ---- Mechanics page: flow diagram ---- */
+
+.flow-diagram-holder {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.flow-diagram {
+  width: 100%;
+  min-width: 640px;
+  height: auto;
+  display: block;
+}
+
+.flow-box {
+  fill: var(--bg-surface);
+  stroke: var(--border);
+  stroke-width: 1.5;
+}
+
+.flow-box-start {
+  fill: var(--bg-page);
+  stroke: var(--border);
+}
+
+.flow-box-accent {
+  fill: var(--accent-light);
+  stroke: var(--accent);
+}
+
+.flow-box-accent-alt {
+  fill: #e6eefb;
+  stroke: #35608f;
+}
+
+.flow-box-end {
+  fill: var(--nav-bg);
+  stroke: var(--nav-bg-dark);
+}
+
+.flow-arrow {
+  stroke: var(--text-secondary);
+  stroke-width: 2;
+  fill: none;
+}
+
+.flow-text-strong {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 650;
+  font-size: 15px;
+  fill: var(--text-primary);
+}
+
+.flow-text-sub {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  font-size: 11.5px;
+  fill: var(--text-secondary);
+}
+
+.flow-text-strong-light {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 650;
+  font-size: 15px;
+  fill: var(--nav-text);
+}
+
+/* ---- Mechanics page: cost-share calculator ---- */
+
+.calc-assumption {
+  background: #fdf0da;
+  color: #6b4a10;
+  border-radius: 8px;
+  padding: 14px 18px;
+  font-size: 0.8438rem;
+  line-height: 1.55;
+  margin: 0 0 20px;
+}
+
+.calc-control {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 0 0 16px;
+}
+
+.calc-control label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 650;
+  margin-bottom: 10px;
+}
+
+.calc-value {
+  color: var(--accent);
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.calc-control input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.calc-control-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7188rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.calc-national {
+  font-size: 0.9375rem;
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  background: var(--accent-light);
+  border-radius: 8px;
+}
+
+.calc-delta {
+  font-family: "IBM Plex Mono", monospace;
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+}
+
+.calc-table .calc-new-total,
+.calc-table .calc-new-percapita {
+  font-weight: 650;
+  color: var(--accent);
 }
 
 footer {

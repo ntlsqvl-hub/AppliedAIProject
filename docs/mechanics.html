@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the Money Moves &middot; Disaster Recovery Equity Project</title>
+<meta name="description" content="How federal disaster-recovery funding is actually allocated and distributed, a timeline of declared disasters in the 8 case-study states, and an interactive cost-share calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;650;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="navbar-inner">
+    <a class="brand" href="index.html">Disaster Recovery Equity Project</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="analysis.html">Analysis</a>
+      <a href="mechanics.html" class="active">How It Works</a>
+      <a href="action-guide.html">Action Guide</a>
+      <a href="sources.html">Sources</a>
+      <a href="https://github.com/ntlsqvl-hub/AppliedAIProject" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-header" id="top">
+    <p class="eyebrow">Mechanics</p>
+    <h1>How the money actually moves</h1>
+    <p class="section-note">
+      Three ways to see the mechanism behind the numbers elsewhere on this site: how a dollar gets
+      from a declared disaster to a check, when the 8 case-study states' declared disasters actually
+      happened, and what changes (and doesn't) if the cost-share formula itself were different.
+    </p>
+  </section>
+
+  <section class="content">
+    <h2>How a disaster becomes a federal dollar</h2>
+    <p class="section-note">
+      Two separate, parallel tracks &mdash; one triggered by a specific declared disaster, one that
+      runs continuously regardless of any single event &mdash; both ending in funds obligated to a
+      state, local, or tribal applicant. Sourced from the Stafford Act mechanics already documented in
+      the <a href="https://github.com/ntlsqvl-hub/AppliedAIProject/blob/main/METHODOLOGY.md" target="_blank" rel="noopener">methodology guide</a>
+      and the case-study corpus.
+    </p>
+    <div class="flow-diagram-holder">
+      <svg viewBox="0 0 900 640" class="flow-diagram" role="img" aria-label="Flow diagram of federal disaster funding: a disaster-triggered track through Public Assistance and the Hazard Mitigation Grant Program, and a separate continuous BRIC track, both ending in funds obligated to applicants.">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#51604f"></path>
+          </marker>
+        </defs>
+
+        <!-- Track A: disaster-triggered -->
+        <rect x="30" y="20" width="380" height="56" rx="8" class="flow-box flow-box-start"></rect>
+        <text x="220" y="54" text-anchor="middle" class="flow-text-strong">A disaster occurs</text>
+
+        <line x1="220" y1="76" x2="220" y2="110" class="flow-arrow" marker-end="url(#arrow)"></line>
+
+        <rect x="30" y="112" width="380" height="72" rx="8" class="flow-box"></rect>
+        <text x="220" y="140" text-anchor="middle" class="flow-text-strong">Presidential Major Disaster</text>
+        <text x="220" y="160" text-anchor="middle" class="flow-text-strong">Declaration (Stafford Act)</text>
+        <text x="220" y="178" text-anchor="middle" class="flow-text-sub">Governor requests; President approves</text>
+
+        <line x1="220" y1="184" x2="220" y2="218" class="flow-arrow" marker-end="url(#arrow)"></line>
+
+        <rect x="30" y="220" width="380" height="110" rx="8" class="flow-box flow-box-accent"></rect>
+        <text x="220" y="246" text-anchor="middle" class="flow-text-strong">Public Assistance (PA)</text>
+        <text x="220" y="266" text-anchor="middle" class="flow-text-sub">Emergency work: 100% federal, first 30 days</text>
+        <text x="220" y="284" text-anchor="middle" class="flow-text-sub">Permanent work: standard 75% federal / 25% local</text>
+        <text x="220" y="302" text-anchor="middle" class="flow-text-sub">Adjustable case-by-case via existing FEMA discretion</text>
+        <text x="220" y="320" text-anchor="middle" class="flow-text-sub">(used for LA, WV, and Alabama &mdash; see Option B)</text>
+
+        <line x1="220" y1="330" x2="220" y2="364" class="flow-arrow" marker-end="url(#arrow)"></line>
+
+        <rect x="30" y="366" width="380" height="110" rx="8" class="flow-box flow-box-accent"></rect>
+        <text x="220" y="392" text-anchor="middle" class="flow-text-strong">Hazard Mitigation Grant</text>
+        <text x="220" y="410" text-anchor="middle" class="flow-text-strong">Program (HMGP)</text>
+        <text x="220" y="430" text-anchor="middle" class="flow-text-sub">Funded as a % of the disaster's total PA cost:</text>
+        <text x="220" y="448" text-anchor="middle" class="flow-text-sub">15% of first $2B, 10% of next $8B, 7.5% above</text>
+        <text x="220" y="466" text-anchor="middle" class="flow-text-sub">(up to 20% with an approved Enhanced Mitigation Plan)</text>
+
+        <!-- Track B: continuous, independent of any single disaster -->
+        <rect x="490" y="20" width="380" height="56" rx="8" class="flow-box flow-box-start"></rect>
+        <text x="680" y="54" text-anchor="middle" class="flow-text-strong">No disaster required</text>
+
+        <line x1="680" y1="76" x2="680" y2="110" class="flow-arrow" marker-end="url(#arrow)"></line>
+
+        <rect x="490" y="112" width="380" height="110" rx="8" class="flow-box flow-box-accent-alt"></rect>
+        <text x="680" y="138" text-anchor="middle" class="flow-text-strong">Building Resilient Infrastructure</text>
+        <text x="680" y="156" text-anchor="middle" class="flow-text-strong">and Communities (BRIC)</text>
+        <text x="680" y="176" text-anchor="middle" class="flow-text-sub">A separate annual appropriated pool, independent</text>
+        <text x="680" y="194" text-anchor="middle" class="flow-text-sub">of whether this state had a declared disaster</text>
+        <text x="680" y="212" text-anchor="middle" class="flow-text-sub">this year &mdash; see Option C</text>
+
+        <line x1="680" y1="222" x2="680" y2="256" class="flow-arrow" marker-end="url(#arrow)"></line>
+
+        <rect x="490" y="258" width="380" height="110" rx="8" class="flow-box flow-box-accent-alt"></rect>
+        <text x="680" y="284" text-anchor="middle" class="flow-text-strong">State/territory allocation,</text>
+        <text x="680" y="302" text-anchor="middle" class="flow-text-strong">tribal set-aside, or national</text>
+        <text x="680" y="320" text-anchor="middle" class="flow-text-strong">competition</text>
+        <text x="680" y="340" text-anchor="middle" class="flow-text-sub">National pool scored on benefit-cost ratio;</text>
+        <text x="680" y="358" text-anchor="middle" class="flow-text-sub">documented to favor high-capacity applicants</text>
+
+        <!-- Convergence -->
+        <line x1="220" y1="476" x2="220" y2="540" class="flow-arrow"></line>
+        <line x1="680" y1="368" x2="680" y2="540" class="flow-arrow"></line>
+        <line x1="220" y1="540" x2="680" y2="540" class="flow-arrow"></line>
+        <line x1="450" y1="540" x2="450" y2="560" class="flow-arrow" marker-end="url(#arrow)"></line>
+
+        <rect x="250" y="562" width="400" height="60" rx="8" class="flow-box flow-box-end"></rect>
+        <text x="450" y="588" text-anchor="middle" class="flow-text-strong-light">Funds obligated to a state, local,</text>
+        <text x="450" y="606" text-anchor="middle" class="flow-text-strong-light">or tribal applicant</text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="content alt">
+    <h2>When the case-study states' disasters happened</h2>
+    <p class="section-note">
+      Every declared disaster in the 8 case-study states, 2017&ndash;2026, sized by combined
+      Public Assistance + Hazard Mitigation federal funding and colored by hazard type. Built directly
+      from the raw OpenFEMA pulls, not the state-level aggregates used elsewhere on this site.
+    </p>
+    <figure>
+      <img src="assets/disaster_timeline.png" alt="Scatter timeline of declared disasters by state and year, sized by combined federal funding and colored by hazard type, 2017 to 2026">
+      <figcaption>
+        Generated by <code>disaster_equity_data/figures/disaster_timeline.R</code> from the raw
+        OpenFEMA pulls. The large grey points across every state in 2020 are the COVID-19 biological
+        disaster declaration &mdash; a single nationwide event, not a state-specific one. HMA dollars
+        are matched to PA records by disaster number; a disaster with HMA funding but no matching PA
+        record in this pull is undercounted here &mdash; see the script for details.
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="content" id="calculator">
+    <h2>What if the cost-share formula were different?</h2>
+    <p class="section-note">
+      Move the slider to a different assumed federal cost-share percentage and see how each
+      case-study state's total federal funding and per-capita funding would change, holding actual
+      project costs (2017&ndash;2026) fixed.
+    </p>
+    <div class="calc-assumption">
+      <strong>Assumption, stated plainly:</strong> this recomputes each state's real 2017&ndash;2026
+      combined PA + HMA federal funding as if it reflected a single, uniform federal cost-share rate
+      (the 75% statutory standard), then rescales it to whatever rate the slider is set to. The real
+      effective rate varies by disaster, category, and case-by-case FEMA discretion &mdash; this
+      project's own case studies document several (Louisiana, West Virginia, Alabama) where the rate
+      was negotiated upward from 75%. Treat this as an illustrative recalculation of the <em>existing
+      dollars already spent</em>, not a forecast of a specific future disaster's cost or of how a real
+      formula change would be implemented.
+      <br><br>
+      <strong>What this does not model:</strong> how many low-capacity counties would receive a BRIC
+      award under a different scoring formula. The only real data available on that question is the
+      national aggregate already cited on the <a href="analysis.html">Analysis page</a> (3% of
+      national-competition BRIC funding to low-capacity counties vs. 83% to high-capacity ones) &mdash;
+      there's no county-level BRIC application/scoring dataset in this project to recompute that figure
+      under a hypothetical rule, so it isn't included as an adjustable output here.
+    </div>
+    <div class="calc-control">
+      <label for="share-slider">Assumed federal cost-share: <span id="share-value" class="calc-value">75%</span></label>
+      <input type="range" id="share-slider" min="50" max="100" value="75" step="1">
+      <div class="calc-control-labels"><span>50%</span><span>75% (current statutory standard)</span><span>100%</span></div>
+    </div>
+    <div class="calc-national" id="calc-national">
+      National total federal funding (50 states + DC, 2017&ndash;2026): <strong id="national-total">$200.9B</strong>
+      <span class="calc-delta" id="national-delta"></span>
+    </div>
+    <div class="matrix-scroll">
+      <table class="criteria-matrix calc-table">
+        <thead>
+          <tr>
+            <th scope="col">State</th>
+            <th scope="col">Total funding (current)</th>
+            <th scope="col">Total funding (at slider %)</th>
+            <th scope="col">Per capita (current)</th>
+            <th scope="col">Per capita (at slider %)</th>
+          </tr>
+        </thead>
+        <tbody id="calc-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Disaster Recovery Equity Project &middot;
+  <a href="https://github.com/ntlsqvl-hub/AppliedAIProject" target="_blank" rel="noopener">Source repository</a>
+</footer>
+
+<script>
+const BASELINE_SHARE = 0.75;
+const STATE_FUNDING = [
+  {name: "Alabama", total: 865967926, population: 4876250},
+  {name: "Arkansas", total: 890459575, population: 2999370},
+  {name: "Kentucky", total: 2313773834, population: 4449052},
+  {name: "Louisiana", total: 14742004090, population: 4664362},
+  {name: "Mississippi", total: 1255843625, population: 2984418},
+  {name: "New Mexico", total: 1667247175, population: 2092454},
+  {name: "Oklahoma", total: 1356704856, population: 3932870},
+  {name: "West Virginia", total: 698998329, population: 1817305}
+];
+const NATIONAL_TOTAL = 200941519939;
+
+function fmtMoney(n) {
+  if (Math.abs(n) >= 1e9) return '$' + (n / 1e9).toFixed(2) + 'B';
+  if (Math.abs(n) >= 1e6) return '$' + (n / 1e6).toFixed(1) + 'M';
+  return '$' + Math.round(n).toLocaleString();
+}
+function fmtPerCapita(n) {
+  return '$' + n.toLocaleString(undefined, {maximumFractionDigits: 0});
+}
+
+const tbody = document.getElementById('calc-tbody');
+STATE_FUNDING.forEach(s => {
+  const tr = document.createElement('tr');
+  tr.innerHTML = `<th scope="row">${s.name}</th>
+    <td>${fmtMoney(s.total)}</td>
+    <td class="calc-new-total">&mdash;</td>
+    <td>${fmtPerCapita(s.total / s.population)}</td>
+    <td class="calc-new-percapita">&mdash;</td>`;
+  tbody.appendChild(tr);
+});
+
+const slider = document.getElementById('share-slider');
+const shareValue = document.getElementById('share-value');
+const nationalTotalEl = document.getElementById('national-total');
+const nationalDeltaEl = document.getElementById('national-delta');
+const rows = Array.from(tbody.querySelectorAll('tr'));
+
+function update() {
+  const share = Number(slider.value) / 100;
+  shareValue.textContent = slider.value + '%';
+
+  const newNationalTotal = NATIONAL_TOTAL / BASELINE_SHARE * share;
+  nationalTotalEl.nextSibling; // no-op, keep current structure
+  const deltaNational = newNationalTotal - NATIONAL_TOTAL;
+  nationalDeltaEl.textContent = share === BASELINE_SHARE
+    ? ''
+    : ' → ' + fmtMoney(newNationalTotal) + ' (' + (deltaNational >= 0 ? '+' : '') + fmtMoney(deltaNational) + ')';
+
+  STATE_FUNDING.forEach((s, i) => {
+    const newTotal = s.total / BASELINE_SHARE * share;
+    const newPerCapita = newTotal / s.population;
+    const row = rows[i];
+    row.querySelector('.calc-new-total').textContent = fmtMoney(newTotal);
+    row.querySelector('.calc-new-percapita').textContent = fmtPerCapita(newPerCapita);
+  });
+}
+slider.addEventListener('input', update);
+update();
+</script>
+
+</body>
+</html>

@@ -10,7 +10,7 @@
 
 **Intended product**: decision memo with technical appendix.
 
-**Project website**: https://ntlsqvl-hub.github.io/AppliedAIProject/ (4 pages: Home, Analysis, Action Guide, Sources)
+**Project website**: https://ntlsqvl-hub.github.io/AppliedAIProject/ (5 pages: Home, Analysis, How It Works, Action Guide, Sources)
 
 **To reproduce any result in this repo, start with [METHODOLOGY.md](METHODOLOGY.md)** — it's the single entry point tying every pipeline stage to the exact script/command that produces it, in order.
 
