@@ -455,7 +455,7 @@ figcaption {
   margin-bottom: 4px;
 }
 .rating.strong { background: var(--accent-light); color: var(--accent); }
-.rating.moderate { background: #fdf0da; color: #9a6a16; }
+.rating.moderate { background: #fdf0da; color: #8d6114; }
 .rating.weak { background: #fbe4e3; color: #b23b3a; }
 .rating.mixed { background: #e6eefb; color: #35608f; }
 
