@@ -8,7 +8,7 @@
 
 **Case studies**: 8 states (Louisiana, Kentucky, Mississippi, Oklahoma, West Virginia, Arkansas, New Mexico, Alabama), backed by 77 qualitative source documents — see `disaster_equity_data/state_case_study_sources.md`.
 
-**Policy product**: the public website below — a 5-page web application (data, analysis, mechanics, a recommendation, and sourcing), not a separate memo document. The recommendation itself is stated plainly on the [Action Guide page](https://ntlsqvl-hub.github.io/AppliedAIProject/action-guide.html#decide).
+**Policy product**: the public website below — a 5-page web application (data, analysis, mechanics, a recommendation, and sourcing). The recommendation itself is stated plainly on the [Action Guide page](https://ntlsqvl-hub.github.io/AppliedAIProject/action-guide.html#decide).
 
 **Project website**: https://ntlsqvl-hub.github.io/AppliedAIProject/ (5 pages: Home, Analysis, How It Works, Action Guide, Sources)
 
